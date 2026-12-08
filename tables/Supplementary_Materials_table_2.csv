@@ -1,0 +1,25 @@
+Barcode,Isolate,Expected species,Reference,Cpu identity percentage,Cpu aligned base pairs,Cpu sanger coverage percentage,Gpu identity percentage,Gpu aligned base pairs,Gpu sanger coverage percentage
+B25,HPI25,Rhizopus stolonifer,reference not evaluable (low-quality Sanger: homopolymer runs; atypical base composition),91.67,288,101.1,90.91,286,100.4
+B26,HPI25,Rhizopus stolonifer,reference not evaluable (low-quality Sanger: homopolymer runs; atypical base composition),91.58,285,100.0,91.9,284,99.6
+B29,HP7,Rhizopus stolonifer,reference not evaluable (low-quality Sanger: homopolymer runs; atypical base composition),83.77,419,88.4,84.09,421,88.8
+B30,HP7,Rhizopus stolonifer,reference not evaluable (low-quality Sanger: homopolymer runs; atypical base composition),83.01,418,88.2,83.77,419,88.4
+B31,HP7,Rhizopus stolonifer,reference not evaluable (low-quality Sanger: homopolymer runs; atypical base composition),83.92,423,89.2,83.61,421,88.8
+B32,HP7,Rhizopus stolonifer,reference not evaluable (low-quality Sanger: homopolymer runs; atypical base composition),82.27,423,89.2,83.26,424,89.5
+B37,HPI23,Aspergillus niger,valid reference,99.48,574,97.6,100.0,567,96.4
+B38,HPI23,Aspergillus niger,valid reference,98.94,566,96.3,99.64,561,95.4
+B40,HPI23,Aspergillus niger,valid reference,99.3,568,96.6,100.0,573,97.4
+B41,HP9,Aspergillus niger,valid reference,98.47,524,100.6,100.0,512,98.3
+B43,HP9,Aspergillus niger,valid reference,98.84,517,99.2,99.73,376,72.2
+B44,HP9,Aspergillus niger,valid reference,99.04,521,100.0,99.81,516,99.0
+B45,HBAN19,Aspergillus niger,valid reference,98.85,521,93.4,99.79,480,86.0
+B46,HBAN19,Aspergillus niger,valid reference,99.24,527,94.4,99.81,527,94.4
+B47,HBAN19,Aspergillus niger,valid reference,99.05,525,94.1,100.0,522,93.5
+B48,HBAN19,Aspergillus niger,valid reference,99.24,523,93.7,99.81,522,93.5
+B491,HPIÑ1,Cladosporium cladosporioides,reference discordant (Sanger = Penicillium; nanopore consensus = Cladosporium; ~99% to HBAN8 Sanger),90.0,220,41.7,88.56,236,44.7
+B501,HPIÑ1,Cladosporium cladosporioides,reference discordant (Sanger = Penicillium; nanopore consensus = Cladosporium; ~99% to HBAN8 Sanger),88.14,236,44.7,88.56,236,44.7
+B511,HPIÑ1,Cladosporium cladosporioides,reference discordant (Sanger = Penicillium; nanopore consensus = Cladosporium; ~99% to HBAN8 Sanger),88.14,236,44.7,88.56,236,44.7
+B521,HPIÑ1,Cladosporium cladosporioides,reference discordant (Sanger = Penicillium; nanopore consensus = Cladosporium; ~99% to HBAN8 Sanger),88.14,236,44.7,88.56,236,44.7
+B53,HBAN8,Cladosporium cladosporioides,valid reference,99.05,528,92.8,100.0,524,92.1
+B54,HBAN8,Cladosporium cladosporioides,valid reference,99.62,525,92.3,99.42,520,91.4
+B55,HBAN8,Cladosporium cladosporioides,valid reference,99.42,520,91.4,100.0,499,87.7
+B56,HBAN8,Cladosporium cladosporioides,valid reference,99.62,526,92.4,100.0,512,90.0

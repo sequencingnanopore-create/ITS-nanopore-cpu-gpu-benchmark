@@ -1,0 +1,537 @@
+qseqid	method	genus	species	confidence	rule
+HBAN14_B33__consensus_cluster_10	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HBAN14_B33__consensus_cluster_14	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HBAN14_B33__consensus_cluster_15	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93	C
+HBAN14_B33__consensus_cluster_16	BLAST_species	Rhizopus	Rhizopus_stolonifer	989.943	A
+HBAN14_B33__consensus_cluster_28	BLAST_genus	Rhizopus		986.749	B
+HBAN14_B33__consensus_cluster_29	Fungi_sp	Fungi		0.0	Fallback
+HBAN14_B33__consensus_cluster_37	Fungi_sp	Fungi		0.0	Fallback
+HBAN14_B33__consensus_cluster_38	Fungi_sp	Fungi		0.0	Fallback
+HBAN14_B33__consensus_cluster_4	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HBAN14_B33__consensus_cluster_47	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.396	A
+HBAN14_B33__consensus_cluster_5	SINTAX_genus	Rhizopus		0.92	C
+HBAN14_B33__consensus_cluster_50	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B33__consensus_cluster_59	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B33__consensus_cluster_65	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.442	A
+HBAN14_B33__consensus_cluster_67	BLAST_species	Rhizopus	Rhizopus_stolonifer	983.265	A
+HBAN14_B33__consensus_cluster_7	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B33__consensus_cluster_71	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.585	A
+HBAN14_B33__consensus_cluster_77	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.582	A
+HBAN14_B33__consensus_cluster_8	BLAST_genus	Rhizopus		975.453	B
+HBAN14_B33__consensus_cluster_83	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.986	A
+HBAN14_B33__consensus_cluster_9	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.686	A
+HBAN14_B33__consensus_cluster_93	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.736	A
+HBAN14_B34__consensus_cluster_0	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B34__consensus_cluster_1	BLAST_species	Rhizopus	Rhizopus_stolonifer	985.404	A
+HBAN14_B34__consensus_cluster_12	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.031	A
+HBAN14_B34__consensus_cluster_129	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.634	A
+HBAN14_B34__consensus_cluster_130	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.663	A
+HBAN14_B34__consensus_cluster_136	BLAST_genus	Rhizopus		959.754	B
+HBAN14_B34__consensus_cluster_15	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.682	A
+HBAN14_B34__consensus_cluster_2	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.401	A
+HBAN14_B34__consensus_cluster_34	BLAST_species	Rhizopus	Rhizopus_stolonifer	990.022	A
+HBAN14_B34__consensus_cluster_56	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.279	A
+HBAN14_B34__consensus_cluster_63	BLAST_species	Rhizopus	Rhizopus_stolonifer	985.522	A
+HBAN14_B34__consensus_cluster_66	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.328	A
+HBAN14_B34__consensus_cluster_67	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.772	A
+HBAN14_B35__consensus_cluster_0	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B35__consensus_cluster_109	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.725	A
+HBAN14_B35__consensus_cluster_112	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B35__consensus_cluster_115	BLAST_genus	Rhizopus		963.021	B
+HBAN14_B35__consensus_cluster_12	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.764	A
+HBAN14_B35__consensus_cluster_130	BLAST_genus	Rhizopus		95.41	B
+HBAN14_B35__consensus_cluster_14	BLAST_species	Rhizopus	Rhizopus_stolonifer	987.354	A
+HBAN14_B35__consensus_cluster_143	BLAST_genus	Rhizopus		977.677	B
+HBAN14_B35__consensus_cluster_149	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HBAN14_B35__consensus_cluster_161	BLAST_genus	Rhizopus		953.747	B
+HBAN14_B35__consensus_cluster_17	BLAST_genus	Rhizopus		967.603	B
+HBAN14_B35__consensus_cluster_171	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.534	A
+HBAN14_B35__consensus_cluster_196	BLAST_species	Rhizopus	Rhizopus_stolonifer	990.116	A
+HBAN14_B35__consensus_cluster_198	BLAST_genus	Rhizopus		956.304	B
+HBAN14_B35__consensus_cluster_219	BLAST_genus	Rhizopus		960.821	B
+HBAN14_B35__consensus_cluster_22	BLAST_genus	Rhizopus		978.658	B
+HBAN14_B35__consensus_cluster_240	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HBAN14_B35__consensus_cluster_26	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.255	A
+HBAN14_B35__consensus_cluster_276	Fungi_sp	Fungi		0.0	Fallback
+HBAN14_B35__consensus_cluster_282	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.804	A
+HBAN14_B35__consensus_cluster_283	BLAST_genus	Rhizopus		9.719.575	B
+HBAN14_B35__consensus_cluster_292	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.579	A
+HBAN14_B35__consensus_cluster_302	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.376	A
+HBAN14_B35__consensus_cluster_314	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HBAN14_B35__consensus_cluster_343	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.123	A
+HBAN14_B35__consensus_cluster_357	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.237	A
+HBAN14_B35__consensus_cluster_39	BLAST_species	Rhizopus	Rhizopus_stolonifer	984.227	A
+HBAN14_B35__consensus_cluster_393	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.707	A
+HBAN14_B35__consensus_cluster_5	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HBAN14_B35__consensus_cluster_7	BLAST_genus	Rhizopus		9.711.725	B
+HBAN14_B35__consensus_cluster_71	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HBAN14_B35__consensus_cluster_79	BLAST_genus	Rhizopus		96.58	B
+HBAN14_B35__consensus_cluster_82	BLAST_genus	Rhizopus		970.175	B
+HBAN14_B36__consensus_cluster_103	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.179	A
+HBAN14_B36__consensus_cluster_201	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HBAN14_B36__consensus_cluster_237	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.273	A
+HBAN14_B36__consensus_cluster_287	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.921	A
+HBAN14_B36__consensus_cluster_313	BLAST_species	Rhizopus	Rhizopus_stolonifer	984.289	A
+HBAN14_B36__consensus_cluster_329	BLAST_species	Rhizopus	Rhizopus_stolonifer	984.057	A
+HBAN14_B36__consensus_cluster_387	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.167	A
+HBAN14_B36__consensus_cluster_444	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.355	A
+HBAN14_B36__consensus_cluster_5	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93	C
+HP7_B29__consensus_cluster_0	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.814	A
+HP7_B29__consensus_cluster_1	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_10	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_100	BLAST_genus	Rhizopus		961.357	B
+HP7_B29__consensus_cluster_1002	BLAST_genus	Rhizopus		940.144	B
+HP7_B29__consensus_cluster_101	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_1012	BLAST_genus	Rhizopus		975.249	B
+HP7_B29__consensus_cluster_1016	BLAST_genus	Rhizopus		956.832	B
+HP7_B29__consensus_cluster_1023	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_103	BLAST_genus	Rhizopus		983.837	B
+HP7_B29__consensus_cluster_1033	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.92	C
+HP7_B29__consensus_cluster_104	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.117	A
+HP7_B29__consensus_cluster_1048	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_1049	BLAST_genus	Rhizopus		965.322	B
+HP7_B29__consensus_cluster_106	SINTAX_genus	Rhizopus		0.95	C
+HP7_B29__consensus_cluster_1073	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1081	BLAST_genus	Rhizopus		967.004	B
+HP7_B29__consensus_cluster_1086	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1088	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_1090	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.436	A
+HP7_B29__consensus_cluster_1096	BLAST_species	Rhizopus	Rhizopus_stolonifer	985.143	A
+HP7_B29__consensus_cluster_1099	BLAST_genus	Rhizopus		969.886	B
+HP7_B29__consensus_cluster_1106	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.618	A
+HP7_B29__consensus_cluster_1114	BLAST_genus	Rhizopus		960.544	B
+HP7_B29__consensus_cluster_112	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_1130	BLAST_genus	Rhizopus		966.366	B
+HP7_B29__consensus_cluster_114	BLAST_genus	Rhizopus		96.443	B
+HP7_B29__consensus_cluster_1142	BLAST_genus	Rhizopus		968.435	B
+HP7_B29__consensus_cluster_1145	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1149	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.085	A
+HP7_B29__consensus_cluster_115	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1154	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1156	BLAST_genus	Rhizopus		962.665	B
+HP7_B29__consensus_cluster_1159	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.674	A
+HP7_B29__consensus_cluster_116	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1178	BLAST_genus	Rhizopus		954.447	B
+HP7_B29__consensus_cluster_119	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1195	BLAST_genus	Rhizopus		951.341	B
+HP7_B29__consensus_cluster_120	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.039	A
+HP7_B29__consensus_cluster_121	BLAST_genus	Rhizopus		95.126	B
+HP7_B29__consensus_cluster_1214	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1235	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_1242	BLAST_genus	Rhizopus		981.482	B
+HP7_B29__consensus_cluster_1254	BLAST_genus	Rhizopus		951.361	B
+HP7_B29__consensus_cluster_1287	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HP7_B29__consensus_cluster_1300	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1306	BLAST_genus	Rhizopus		966.046	B
+HP7_B29__consensus_cluster_132	BLAST_genus	Rhizopus		968.322	B
+HP7_B29__consensus_cluster_133	BLAST_genus	Rhizopus		942.207	B
+HP7_B29__consensus_cluster_1336	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1339	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_136	BLAST_species	Rhizopus	Rhizopus_stolonifer	984.391	A
+HP7_B29__consensus_cluster_1367	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_1374	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_1391	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.711	A
+HP7_B29__consensus_cluster_1401	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1427	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_1432	BLAST_species	Rhizopus	Rhizopus_stolonifer	984.057	A
+HP7_B29__consensus_cluster_1446	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.315	A
+HP7_B29__consensus_cluster_145	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.696	A
+HP7_B29__consensus_cluster_1468	BLAST_genus	Rhizopus		956.407	B
+HP7_B29__consensus_cluster_1472	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.716	A
+HP7_B29__consensus_cluster_1499	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_1502	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HP7_B29__consensus_cluster_1503	BLAST_genus	Rhizopus		951.397	B
+HP7_B29__consensus_cluster_1507	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.294	A
+HP7_B29__consensus_cluster_1520	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.793	A
+HP7_B29__consensus_cluster_1522	BLAST_genus	Rhizopus		948.196	B
+HP7_B29__consensus_cluster_153	BLAST_genus	Rhizopus		962.963	B
+HP7_B29__consensus_cluster_1534	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.537	A
+HP7_B29__consensus_cluster_1550	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1551	BLAST_genus	Rhizopus		968.743	B
+HP7_B29__consensus_cluster_1559	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1577	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_1589	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1591	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.386	A
+HP7_B29__consensus_cluster_1596	BLAST_genus	Rhizopus		975.244	B
+HP7_B29__consensus_cluster_160	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1604	BLAST_genus	Rhizopus		960.221	B
+HP7_B29__consensus_cluster_1605	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1613	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_163	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_1658	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_166	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.946	A
+HP7_B29__consensus_cluster_1685	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1687	BLAST_genus	Rhizopus		958.504	B
+HP7_B29__consensus_cluster_1696	BLAST_genus	Rhizopus		985.573	B
+HP7_B29__consensus_cluster_172	BLAST_genus	Rhizopus		944.663	B
+HP7_B29__consensus_cluster_1737	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.449	A
+HP7_B29__consensus_cluster_1748	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.267	A
+HP7_B29__consensus_cluster_1769	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.951	A
+HP7_B29__consensus_cluster_1777	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1781	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HP7_B29__consensus_cluster_1788	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_179	BLAST_genus	Rhizopus		949.676	B
+HP7_B29__consensus_cluster_1790	BLAST_genus	Rhizopus		952.837	B
+HP7_B29__consensus_cluster_1808	BLAST_genus	Rhizopus		973.251	B
+HP7_B29__consensus_cluster_1858	BLAST_genus	Rhizopus		952.257	B
+HP7_B29__consensus_cluster_1860	BLAST_genus	Rhizopus		957.719	B
+HP7_B29__consensus_cluster_1867	BLAST_genus	Rhizopus		955.463	B
+HP7_B29__consensus_cluster_190	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1930	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_1963	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_1969	BLAST_genus	Rhizopus		962.213	B
+HP7_B29__consensus_cluster_1978	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.456	A
+HP7_B29__consensus_cluster_204	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_2063	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_207	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.961	A
+HP7_B29__consensus_cluster_211	BLAST_genus	Rhizopus		944.873	B
+HP7_B29__consensus_cluster_2113	BLAST_genus	Rhizopus		959.758	B
+HP7_B29__consensus_cluster_2136	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_214	BLAST_genus	Rhizopus		965.837	B
+HP7_B29__consensus_cluster_2154	BLAST_genus	Rhizopus		966.858	B
+HP7_B29__consensus_cluster_2276	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.506	A
+HP7_B29__consensus_cluster_2278	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_231	BLAST_genus	Rhizopus		968.366	B
+HP7_B29__consensus_cluster_2317	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.057	A
+HP7_B29__consensus_cluster_241	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HP7_B29__consensus_cluster_245	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_247	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_255	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_264	BLAST_genus	Rhizopus		967.003	B
+HP7_B29__consensus_cluster_269	BLAST_genus	Rhizopus		963.034	B
+HP7_B29__consensus_cluster_270	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_271	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_276	BLAST_genus	Rhizopus		96.716	B
+HP7_B29__consensus_cluster_278	BLAST_genus	Rhizopus		940.087	B
+HP7_B29__consensus_cluster_294	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_296	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_298	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_3	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_300	BLAST_genus	Rhizopus		964.423	B
+HP7_B29__consensus_cluster_304	BLAST_genus	Rhizopus		959.167	B
+HP7_B29__consensus_cluster_31	BLAST_genus	Rhizopus		949.557	B
+HP7_B29__consensus_cluster_313	BLAST_genus	Rhizopus		975.477	B
+HP7_B29__consensus_cluster_316	BLAST_genus	Rhizopus		968.731	B
+HP7_B29__consensus_cluster_322	BLAST_genus	Rhizopus		966.634	B
+HP7_B29__consensus_cluster_324	BLAST_genus	Rhizopus		950.652	B
+HP7_B29__consensus_cluster_328	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_329	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.421	A
+HP7_B29__consensus_cluster_33	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93	C
+HP7_B29__consensus_cluster_330	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_332	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_341	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_345	BLAST_genus	Rhizopus		967.065	B
+HP7_B29__consensus_cluster_346	BLAST_genus	Rhizopus		992.108	B
+HP7_B29__consensus_cluster_353	BLAST_genus	Rhizopus		960.255	B
+HP7_B29__consensus_cluster_373	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.856	A
+HP7_B29__consensus_cluster_376	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_38	BLAST_genus	Rhizopus		974.133	B
+HP7_B29__consensus_cluster_381	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_391	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.373	A
+HP7_B29__consensus_cluster_396	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_4	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_40	BLAST_genus	Rhizopus		96.633	B
+HP7_B29__consensus_cluster_406	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.446	A
+HP7_B29__consensus_cluster_408	BLAST_genus	Rhizopus		95.115	B
+HP7_B29__consensus_cluster_410	BLAST_genus	Rhizopus		963.746	B
+HP7_B29__consensus_cluster_415	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.525	A
+HP7_B29__consensus_cluster_435	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_437	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_441	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.789	A
+HP7_B29__consensus_cluster_457	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_459	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_462	BLAST_genus	Rhizopus		967.473	B
+HP7_B29__consensus_cluster_465	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_481	BLAST_genus	Rhizopus		968.395	B
+HP7_B29__consensus_cluster_482	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_487	BLAST_genus	Rhizopus		94.848	B
+HP7_B29__consensus_cluster_490	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_5	BLAST_genus	Rhizopus		969.501	B
+HP7_B29__consensus_cluster_502	BLAST_genus	Rhizopus		968.831	B
+HP7_B29__consensus_cluster_510	BLAST_genus	Rhizopus		953.059	B
+HP7_B29__consensus_cluster_522	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_528	BLAST_genus	Rhizopus		945.793	B
+HP7_B29__consensus_cluster_529	BLAST_genus	Rhizopus		969.581	B
+HP7_B29__consensus_cluster_539	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HP7_B29__consensus_cluster_54	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.646	A
+HP7_B29__consensus_cluster_542	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HP7_B29__consensus_cluster_548	BLAST_genus	Rhizopus		95.141	B
+HP7_B29__consensus_cluster_550	BLAST_genus	Rhizopus		962.116	B
+HP7_B29__consensus_cluster_552	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_563	BLAST_genus	Rhizopus		946.563	B
+HP7_B29__consensus_cluster_57	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_570	BLAST_genus	Rhizopus		958.254	B
+HP7_B29__consensus_cluster_572	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_576	BLAST_genus	Rhizopus		94.348	B
+HP7_B29__consensus_cluster_581	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.653	A
+HP7_B29__consensus_cluster_582	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.516	A
+HP7_B29__consensus_cluster_594	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.781	A
+HP7_B29__consensus_cluster_599	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.907	A
+HP7_B29__consensus_cluster_608	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_609	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.9	C
+HP7_B29__consensus_cluster_619	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_62	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.621	A
+HP7_B29__consensus_cluster_621	BLAST_genus	Rhizopus		968.543	B
+HP7_B29__consensus_cluster_622	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.146	A
+HP7_B29__consensus_cluster_626	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HP7_B29__consensus_cluster_628	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_632	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_64	BLAST_genus	Rhizopus		940.803	B
+HP7_B29__consensus_cluster_641	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.91	C
+HP7_B29__consensus_cluster_643	BLAST_genus	Rhizopus		968.639	B
+HP7_B29__consensus_cluster_647	BLAST_genus	Rhizopus		942.782	B
+HP7_B29__consensus_cluster_648	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_658	BLAST_genus	Rhizopus		972.675	B
+HP7_B29__consensus_cluster_664	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_670	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.229	A
+HP7_B29__consensus_cluster_671	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_675	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HP7_B29__consensus_cluster_680	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_684	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_685	BLAST_genus	Rhizopus		949.949	B
+HP7_B29__consensus_cluster_69	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_692	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_70	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_700	BLAST_genus	Rhizopus		96.848	B
+HP7_B29__consensus_cluster_706	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_707	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_72	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.844	A
+HP7_B29__consensus_cluster_720	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_729	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_733	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_738	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.929	A
+HP7_B29__consensus_cluster_74	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.142	A
+HP7_B29__consensus_cluster_745	BLAST_genus	Rhizopus		967.437	B
+HP7_B29__consensus_cluster_75	BLAST_genus	Rhizopus		94.106	B
+HP7_B29__consensus_cluster_755	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.472	A
+HP7_B29__consensus_cluster_766	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_768	BLAST_genus	Rhizopus		941.098	B
+HP7_B29__consensus_cluster_777	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_781	BLAST_genus	Rhizopus		94.432	B
+HP7_B29__consensus_cluster_782	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.842	A
+HP7_B29__consensus_cluster_783	BLAST_genus	Rhizopus		953.436	B
+HP7_B29__consensus_cluster_784	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_785	BLAST_genus	Rhizopus		967.765	B
+HP7_B29__consensus_cluster_794	BLAST_genus	Rhizopus		958.642	B
+HP7_B29__consensus_cluster_795	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.793	A
+HP7_B29__consensus_cluster_796	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.233	A
+HP7_B29__consensus_cluster_798	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_807	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B29__consensus_cluster_812	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_816	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.555	A
+HP7_B29__consensus_cluster_818	BLAST_genus	Rhizopus		962.923	B
+HP7_B29__consensus_cluster_858	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_86	BLAST_genus	Rhizopus		966.012	B
+HP7_B29__consensus_cluster_863	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_872	BLAST_genus	Rhizopus		961.399	B
+HP7_B29__consensus_cluster_901	BLAST_genus	Rhizopus		977.889	B
+HP7_B29__consensus_cluster_911	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_915	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_928	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B29__consensus_cluster_933	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_94	Fungi_sp	Fungi		0.0	Fallback
+HP7_B29__consensus_cluster_947	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.831	A
+HP7_B29__consensus_cluster_95	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B29__consensus_cluster_961	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.816	A
+HP7_B29__consensus_cluster_971	BLAST_genus	Rhizopus		965.181	B
+HP7_B29__consensus_cluster_975	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.769	A
+HP7_B29__consensus_cluster_979	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B29__consensus_cluster_983	BLAST_genus	Rhizopus		946.576	B
+HP7_B29__consensus_cluster_989	BLAST_species	Rhizopus	Rhizopus_stolonifer	984.199	A
+HP7_B29__consensus_cluster_995	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B30__consensus_cluster_100	BLAST_genus	Rhizopus		957.014	B
+HP7_B30__consensus_cluster_102	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.597	A
+HP7_B30__consensus_cluster_110	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_112	BLAST_genus	Rhizopus		959.755	B
+HP7_B30__consensus_cluster_126	BLAST_genus	Rhizopus		960.216	B
+HP7_B30__consensus_cluster_133	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.289	A
+HP7_B30__consensus_cluster_146	Fungi_sp	Fungi		0.0	Fallback
+HP7_B30__consensus_cluster_15	BLAST_genus	Rhizopus		969.097	B
+HP7_B30__consensus_cluster_150	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HP7_B30__consensus_cluster_155	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_16	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_162	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B30__consensus_cluster_17	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HP7_B30__consensus_cluster_171	Fungi_sp	Fungi		0.0	Fallback
+HP7_B30__consensus_cluster_174	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.156	A
+HP7_B30__consensus_cluster_184	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_203	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.022	A
+HP7_B30__consensus_cluster_216	BLAST_genus	Rhizopus		965.522	B
+HP7_B30__consensus_cluster_217	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.868	A
+HP7_B30__consensus_cluster_221	Fungi_sp	Fungi		0.0	Fallback
+HP7_B30__consensus_cluster_227	BLAST_genus	Rhizopus		968.929	B
+HP7_B30__consensus_cluster_238	SINTAX_genus	Rhizopus		0.9	C
+HP7_B30__consensus_cluster_244	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.093	A
+HP7_B30__consensus_cluster_265	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HP7_B30__consensus_cluster_27	BLAST_genus	Rhizopus		976.481	B
+HP7_B30__consensus_cluster_275	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HP7_B30__consensus_cluster_28	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HP7_B30__consensus_cluster_3	Fungi_sp	Fungi		0.0	Fallback
+HP7_B30__consensus_cluster_305	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.772	A
+HP7_B30__consensus_cluster_325	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.245	A
+HP7_B30__consensus_cluster_327	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HP7_B30__consensus_cluster_331	Fungi_sp	Fungi		0.0	Fallback
+HP7_B30__consensus_cluster_338	BLAST_genus	Rhizopus		962.393	B
+HP7_B30__consensus_cluster_356	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.676	A
+HP7_B30__consensus_cluster_357	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_358	BLAST_genus	Rhizopus		955.224	B
+HP7_B30__consensus_cluster_359	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.627	A
+HP7_B30__consensus_cluster_361	BLAST_genus	Rhizopus		969.129	B
+HP7_B30__consensus_cluster_368	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_384	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.141	A
+HP7_B30__consensus_cluster_4	BLAST_genus	Rhizopus		963.352	B
+HP7_B30__consensus_cluster_409	BLAST_species	Rhizopus	Rhizopus_stolonifer	987.064	A
+HP7_B30__consensus_cluster_411	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.169	A
+HP7_B30__consensus_cluster_42	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HP7_B30__consensus_cluster_43	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.128	A
+HP7_B30__consensus_cluster_459	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_48	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_5	BLAST_genus	Rhizopus		966.424	B
+HP7_B30__consensus_cluster_50	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_516	BLAST_genus	Rhizopus		960.118	B
+HP7_B30__consensus_cluster_52	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.416	A
+HP7_B30__consensus_cluster_522	BLAST_species	Rhizopus	Rhizopus_stolonifer	989.699	A
+HP7_B30__consensus_cluster_532	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.077	A
+HP7_B30__consensus_cluster_549	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.067	A
+HP7_B30__consensus_cluster_559	BLAST_species	Rhizopus	Rhizopus_stolonifer	979.005	A
+HP7_B30__consensus_cluster_575	BLAST_genus	Rhizopus		966.022	B
+HP7_B30__consensus_cluster_61	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.924	A
+HP7_B30__consensus_cluster_628	Fungi_sp	Fungi		0.0	Fallback
+HP7_B30__consensus_cluster_77	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_8	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B30__consensus_cluster_81	BLAST_genus	Rhizopus		964.782	B
+HP7_B30__consensus_cluster_83	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.979	A
+HP7_B30__consensus_cluster_90	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.638	A
+HP7_B30__consensus_cluster_97	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97	C
+HP7_B31__consensus_cluster_1104	Fungi_sp	Fungi		0.0	Fallback
+HP7_B31__consensus_cluster_1298	BLAST_genus	Rhizopus		965.232	B
+HP7_B31__consensus_cluster_134	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B31__consensus_cluster_1414	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.252	A
+HP7_B31__consensus_cluster_1759	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HP7_B31__consensus_cluster_1772	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.189	A
+HP7_B31__consensus_cluster_2	BLAST_species	Rhizopus	Rhizopus_stolonifer	983.165	A
+HP7_B31__consensus_cluster_233	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.463	A
+HP7_B31__consensus_cluster_331	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HP7_B31__consensus_cluster_34	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93	C
+HP7_B31__consensus_cluster_382	SINTAX_genus	Rhizopus		0.93	C
+HP7_B31__consensus_cluster_43	Fungi_sp	Fungi		0.0	Fallback
+HP7_B31__consensus_cluster_453	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.027	A
+HP7_B31__consensus_cluster_623	Fungi_sp	Fungi		0.0	Fallback
+HP7_B31__consensus_cluster_636	BLAST_species	Rhizopus	Rhizopus_stolonifer	986.823	A
+HP7_B31__consensus_cluster_638	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.691	A
+HP7_B31__consensus_cluster_74	SINTAX_species	Mucor	Mucor_lilianae	0.94	C
+HP7_B31__consensus_cluster_755	Fungi_sp	Fungi		0.0	Fallback
+HP7_B31__consensus_cluster_759	BLAST_species	Rhizopus	Rhizopus_stolonifer	981.163	A
+HP7_B31__consensus_cluster_900	Fungi_sp	Fungi		0.0	Fallback
+HP7_B32__consensus_cluster_1023	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.509	A
+HPI25_B25__consensus_cluster_1012	BLAST_species	Rhizopus	Rhizopus_stolonifer	990.921	A
+HPI25_B25__consensus_cluster_1042	BLAST_genus	Rhizopus		963.038	B
+HPI25_B25__consensus_cluster_1053	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HPI25_B25__consensus_cluster_106	BLAST_genus	Rhizopus		951.479	B
+HPI25_B25__consensus_cluster_11	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B25__consensus_cluster_112	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.191	A
+HPI25_B25__consensus_cluster_1123	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HPI25_B25__consensus_cluster_1132	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HPI25_B25__consensus_cluster_114	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B25__consensus_cluster_1168	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.853	A
+HPI25_B25__consensus_cluster_120	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HPI25_B25__consensus_cluster_123	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B25__consensus_cluster_126	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B25__consensus_cluster_140	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93	C
+HPI25_B25__consensus_cluster_15	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.869	A
+HPI25_B25__consensus_cluster_16	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.984	A
+HPI25_B25__consensus_cluster_170	BLAST_genus	Rhizopus		956.155	B
+HPI25_B25__consensus_cluster_176	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B25__consensus_cluster_177	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HPI25_B25__consensus_cluster_197	BLAST_genus	Rhizopus		946.542	B
+HPI25_B25__consensus_cluster_2	BLAST_species	Rhizopus	Rhizopus_stolonifer	983.416	A
+HPI25_B25__consensus_cluster_293	BLAST_genus	Rhizopus		970.068.181.818.182	B
+HPI25_B25__consensus_cluster_32	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B25__consensus_cluster_339	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.887	A
+HPI25_B25__consensus_cluster_391	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HPI25_B25__consensus_cluster_396	BLAST_genus	Rhizopus		968.831	B
+HPI25_B25__consensus_cluster_4	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.587	A
+HPI25_B25__consensus_cluster_413	BLAST_genus	Rhizopus		961.555	B
+HPI25_B25__consensus_cluster_429	BLAST_genus	Rhizopus		978.326	B
+HPI25_B25__consensus_cluster_430	BLAST_genus	Rhizopus		964.403	B
+HPI25_B25__consensus_cluster_447	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.307	A
+HPI25_B25__consensus_cluster_452	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HPI25_B25__consensus_cluster_454	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.889	A
+HPI25_B25__consensus_cluster_461	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HPI25_B25__consensus_cluster_47	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.868	A
+HPI25_B25__consensus_cluster_479	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.92	C
+HPI25_B25__consensus_cluster_486	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93	C
+HPI25_B25__consensus_cluster_508	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HPI25_B25__consensus_cluster_522	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.984	A
+HPI25_B25__consensus_cluster_534	BLAST_genus	Rhizopus		96.481	B
+HPI25_B25__consensus_cluster_555	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B25__consensus_cluster_58	BLAST_genus	Rhizopus		96.256	B
+HPI25_B25__consensus_cluster_598	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.791	A
+HPI25_B25__consensus_cluster_601	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.958	A
+HPI25_B25__consensus_cluster_608	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.777	A
+HPI25_B25__consensus_cluster_616	BLAST_genus	Rhizopus		963.553	B
+HPI25_B25__consensus_cluster_631	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.197	A
+HPI25_B25__consensus_cluster_649	BLAST_species	Rhizopus	Rhizopus_stolonifer	976.532	A
+HPI25_B25__consensus_cluster_71	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.9	C
+HPI25_B25__consensus_cluster_725	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.046	A
+HPI25_B25__consensus_cluster_737	BLAST_genus	Rhizopus		964.902	B
+HPI25_B25__consensus_cluster_748	BLAST_species	Rhizopus	Rhizopus_stolonifer	975.462	A
+HPI25_B25__consensus_cluster_807	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HPI25_B25__consensus_cluster_822	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B25__consensus_cluster_824	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.878	A
+HPI25_B25__consensus_cluster_827	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.965	A
+HPI25_B25__consensus_cluster_867	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B25__consensus_cluster_88	BLAST_genus	Rhizopus		968.638	B
+HPI25_B25__consensus_cluster_93	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0	C
+HPI25_B25__consensus_cluster_98	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.204	A
+HPI25_B26__consensus_cluster_10	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B26__consensus_cluster_1029	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B26__consensus_cluster_1033	SINTAX_genus	Rhizopus		0.9	C
+HPI25_B26__consensus_cluster_1097	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.955	A
+HPI25_B26__consensus_cluster_1099	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.492	A
+HPI25_B26__consensus_cluster_1149	BLAST_genus	Rhizopus		97.396	B
+HPI25_B26__consensus_cluster_1174	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B26__consensus_cluster_119	BLAST_genus	Rhizopus		969.598	B
+HPI25_B26__consensus_cluster_1269	SINTAX_genus	Rhizopus		0.91	C
+HPI25_B26__consensus_cluster_1285	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.682	A
+HPI25_B26__consensus_cluster_1287	BLAST_genus	Rhizopus		963.787	B
+HPI25_B26__consensus_cluster_1332	BLAST_genus	Rhizopus		960.371	B
+HPI25_B26__consensus_cluster_1414	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B26__consensus_cluster_1437	BLAST_genus	Rhizopus		965.353	B
+HPI25_B26__consensus_cluster_1480	BLAST_species	Rhizopus	Rhizopus_stolonifer	982.739	A
+HPI25_B26__consensus_cluster_157	BLAST_genus	Rhizopus		967.942	B
+HPI25_B26__consensus_cluster_158	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.91	C
+HPI25_B26__consensus_cluster_1581	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B26__consensus_cluster_160	BLAST_species	Rhizopus	Rhizopus_stolonifer	970.176	A
+HPI25_B26__consensus_cluster_165	BLAST_genus	Rhizopus		950.951	B
+HPI25_B26__consensus_cluster_1675	BLAST_species	Rhizopus	Rhizopus_stolonifer	971.438	A
+HPI25_B26__consensus_cluster_1867	BLAST_species	Rhizopus	Rhizopus_stolonifer	980.026	A
+HPI25_B26__consensus_cluster_196	BLAST_genus	Rhizopus		967.417	B
+HPI25_B26__consensus_cluster_20	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B26__consensus_cluster_2097	BLAST_genus	Rhizopus		964.656	B
+HPI25_B26__consensus_cluster_2109	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.862	A
+HPI25_B26__consensus_cluster_227	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B26__consensus_cluster_228	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B26__consensus_cluster_2330	BLAST_genus	Rhizopus		965.273	B
+HPI25_B26__consensus_cluster_238	BLAST_genus	Rhizopus		957.197	B
+HPI25_B26__consensus_cluster_26	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96	C
+HPI25_B26__consensus_cluster_2829	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98	C
+HPI25_B26__consensus_cluster_33	Fungi_sp	Fungi		0.0	Fallback
+HPI25_B26__consensus_cluster_335	BLAST_genus	Rhizopus		969.016	B
+HPI25_B26__consensus_cluster_365	BLAST_genus	Rhizopus		969.964	B
+HPI25_B26__consensus_cluster_368	BLAST_genus	Rhizopus		969.189	B
+HPI25_B26__consensus_cluster_423	BLAST_genus	Rhizopus		956.822	B
+HPI25_B26__consensus_cluster_451	BLAST_genus	Rhizopus		964.234	B
+HPI25_B26__consensus_cluster_578	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B26__consensus_cluster_614	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B26__consensus_cluster_698	BLAST_genus	Rhizopus		967.474	B
+HPI25_B26__consensus_cluster_75	BLAST_species	Rhizopus	Rhizopus_stolonifer	977.477	A
+HPI25_B26__consensus_cluster_819	BLAST_genus	Rhizopus		963.035	B
+HPI25_B26__consensus_cluster_876	BLAST_species	Rhizopus	Rhizopus_stolonifer	973.754	A
+HPI25_B26__consensus_cluster_891	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94	C
+HPI25_B26__consensus_cluster_899	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99	C
+HPI25_B26__consensus_cluster_93	BLAST_species	Rhizopus	Rhizopus_stolonifer	978.108	A
+HPI25_B26__consensus_cluster_950	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95	C
+HPI25_B26__consensus_cluster_971	BLAST_species	Rhizopus	Rhizopus_stolonifer	974.587	A
+HPI25_B26__consensus_cluster_984	BLAST_species	Rhizopus	Rhizopus_stolonifer	972.573	A
+HPI25_B26__consensus_cluster_994	Fungi_sp	Fungi		0.0	Fallback

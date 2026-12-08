@@ -1,0 +1,29 @@
+Barcode,Isolate,Expected species,Sanger reference usable,CPU OTUs,CPU species rank,CPU species with binomial,CPU genus rank,CPU unassigned,CPU total reads,CPU dominant species by reads,CPU pct reads in expected species,CPU species correct reads rule,CPU genus correct
+B25,HPI25,Rhizopus stolonifer,False,60,41,41,14,5,7275.0,Rhizopus stolonifer,78.7,True,True
+B26,HPI25,Rhizopus stolonifer,False,51,24,24,20,7,6610.0,Rhizopus stolonifer,47.1,True,True
+B29,HP7,Rhizopus stolonifer,False,263,156,156,95,12,12125.0,Rhizopus stolonifer,63.0,True,True
+B30,HP7,Rhizopus stolonifer,False,64,42,42,16,6,10363.0,Rhizopus stolonifer,55.2,True,True
+B31,HP7,Rhizopus stolonifer,False,20,13,13,2,5,8285.0,Rhizopus stolonifer,81.2,True,True
+B32,HP7,Rhizopus stolonifer,False,1,1,1,0,0,9029.0,Rhizopus stolonifer,100.0,True,True
+B33,HBAN14,Rhizopus stolonifer,False,22,16,16,3,3,5289.0,Rhizopus stolonifer,95.5,True,True
+B34,HBAN14,Rhizopus stolonifer,False,13,12,12,1,0,6981.0,Rhizopus stolonifer,98.4,True,True
+B35,HBAN14,Rhizopus stolonifer,False,33,20,20,12,1,3209.0,Rhizopus stolonifer,54.7,True,True
+B36,HBAN14,Rhizopus stolonifer,False,9,9,9,0,0,1087.0,Rhizopus stolonifer,100.0,True,True
+B37,HPI23,Aspergillus niger,True,51,37,23,13,1,8230.0,Aspergillus tubingensis,20.4,False,True
+B38,HPI23,Aspergillus niger,True,31,22,17,9,0,2208.0,Aspergillus tubingensis,13.0,False,True
+B40,HPI23,Aspergillus niger,True,24,11,5,12,1,3617.0,Aspergillus sp,11.8,False,True
+B41,HP9,Aspergillus niger,True,3,3,1,0,0,3202.0,Aspergillus sp,18.7,False,True
+B43,HP9,Aspergillus niger,True,84,35,18,46,3,4978.0,Aspergillus niger,36.4,True,True
+B44,HP9,Aspergillus niger,True,50,34,21,15,1,4040.0,Aspergillus sp,35.1,False,True
+B45,HBAN19,Aspergillus niger,True,1,1,0,0,0,1712.0,Aspergillus sp,0.0,False,True
+B46,HBAN19,Aspergillus niger,True,8,6,3,2,0,162.0,Aspergillus niger,19.8,True,True
+B47,HBAN19,Aspergillus niger,True,8,4,2,4,0,1144.0,Aspergillus niger,42.5,True,True
+B48,HBAN19,Aspergillus niger,True,17,11,6,6,0,9030.0,Aspergillus niger,57.3,True,True
+B49,HPIÑ1,Cladosporium cladosporioides,False,16,11,9,4,1,1729.0,Cladosporium pseudocladosporioides,24.4,False,True
+B50,HPIÑ1,Cladosporium cladosporioides,False,1,0,0,0,1,3679.0,,0.0,False,False
+B51,HPIÑ1,Cladosporium cladosporioides,False,8,5,2,3,0,4901.0,Cladosporium sp,17.7,False,True
+B52,HPIÑ1,Cladosporium cladosporioides,False,15,11,7,1,3,4529.0,Cladosporium sp,4.1,False,True
+B53,HBAN8,Cladosporium cladosporioides,True,14,12,12,0,2,5252.0,Cladosporium tenuissimum,13.8,False,True
+B54,HBAN8,Cladosporium cladosporioides,True,5,5,5,0,0,2688.0,Cladosporium tenuissimum,18.0,False,True
+B55,HBAN8,Cladosporium cladosporioides,True,4,4,4,0,0,664.0,Cladosporium tenuissimum,4.2,False,True
+B56,HBAN8,Cladosporium cladosporioides,True,13,9,9,3,1,4470.0,Cladosporium tenuissimum,0.0,False,True

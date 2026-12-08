@@ -1,0 +1,7 @@
+{
+    "min_length": 625,
+    "min_quality": 10.506545068890448,
+    "vsearch_id": 0.9858143083888529,
+    "min_cluster_size": 3,
+    "identity": 0.5162083846024238
+}

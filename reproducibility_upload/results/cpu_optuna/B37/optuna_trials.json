@@ -1,0 +1,110 @@
+[
+    {
+        "min_length": 621,
+        "min_quality": 14.099948873805278,
+        "vsearch_id": 0.9622572041966941,
+        "min_cluster_size": 5,
+        "identity": 0.5274250806885652,
+        "trial": 0,
+        "value": Infinity
+    },
+    {
+        "min_length": 570,
+        "min_quality": 10.8968665781343,
+        "vsearch_id": 0.9289295430356808,
+        "min_cluster_size": 4,
+        "identity": 0.4965473920611254,
+        "trial": 1,
+        "value": Infinity
+    },
+    {
+        "min_length": 694,
+        "min_quality": 18.249083327580184,
+        "vsearch_id": 0.9024052971039435,
+        "min_cluster_size": 4,
+        "identity": 0.7597954639914533,
+        "trial": 2,
+        "value": Infinity
+    },
+    {
+        "min_length": 451,
+        "min_quality": 10.577674687304722,
+        "vsearch_id": 0.903764385570465,
+        "min_cluster_size": 4,
+        "identity": 0.6230849314728718,
+        "trial": 3,
+        "value": 97.67875017042365
+    },
+    {
+        "min_length": 654,
+        "min_quality": 10.36056750995759,
+        "vsearch_id": 0.8769804255347536,
+        "min_cluster_size": 3,
+        "identity": 0.585940165068091,
+        "trial": 4,
+        "value": Infinity
+    },
+    {
+        "min_length": 810,
+        "min_quality": 12.747260367723813,
+        "vsearch_id": 0.9423361165535477,
+        "min_cluster_size": 4,
+        "identity": 0.7230083975129143,
+        "trial": 5,
+        "value": Infinity
+    },
+    {
+        "min_length": 908,
+        "min_quality": 10.166596903038588,
+        "vsearch_id": 0.8584194084833889,
+        "min_cluster_size": 2,
+        "identity": 0.7808814542906619,
+        "trial": 6,
+        "value": Infinity
+    },
+    {
+        "min_length": 688,
+        "min_quality": 19.27893058530252,
+        "vsearch_id": 0.9300311713303197,
+        "min_cluster_size": 4,
+        "identity": 0.5572185950174088,
+        "trial": 7,
+        "value": Infinity
+    },
+    {
+        "min_length": 489,
+        "min_quality": 10.593466608769512,
+        "vsearch_id": 0.8825936532413708,
+        "min_cluster_size": 4,
+        "identity": 0.7689428360697872,
+        "trial": 8,
+        "value": 98.18610641208625
+    },
+    {
+        "min_length": 427,
+        "min_quality": 12.893089797013047,
+        "vsearch_id": 0.9094952571370598,
+        "min_cluster_size": 3,
+        "identity": 0.7291645642818922,
+        "trial": 9,
+        "value": 97.06322008995599
+    },
+    {
+        "min_length": 999,
+        "min_quality": 16.179548238692696,
+        "vsearch_id": 0.9870110191092412,
+        "min_cluster_size": 2,
+        "identity": 0.6659618464746778,
+        "trial": 10,
+        "value": Infinity
+    },
+    {
+        "min_length": 400,
+        "min_quality": 12.88100417832822,
+        "vsearch_id": 0.9048769940625195,
+        "min_cluster_size": 3,
+        "identity": 0.41774606533398617,
+        "trial": 11,
+        "value": 96.93973941681885
+    }
+]

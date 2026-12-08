@@ -1,0 +1,29 @@
+barcode,trials_run,trials_with_valid_consensus,valid_among_first10_random,best_trial,best_score,phase_of_best_trial
+HPI25_B25,12,8,7,6,99.82,random start-up
+HPI25_B26,12,8,7,1,98.82,random start-up
+HP7_B29,12,7,5,10,97.18,TPE-guided
+HP7_B30,12,7,5,1,99.01,random start-up
+HP7_B31,12,7,5,2,102.57,random start-up
+HP7_B32,12,9,8,2,101.83,random start-up
+HBAN14_B33,12,9,7,9,83.86,random start-up
+HBAN14_B34,20,15,5,7,96.77,random start-up
+HBAN14_B35,12,6,4,5,97.09,random start-up
+HBAN14_B36,12,5,4,5,102.72,random start-up
+HPI23_B37,12,4,3,11,96.94,TPE-guided
+HPI23_B38,12,4,2,8,79.22,random start-up
+HPI23_B40,12,3,2,11,92.34,TPE-guided
+HP9_B41,20,6,3,3,100.89,random start-up
+HP9_B43,12,2,0,11,82.4,TPE-guided
+HP9_B44,12,2,0,11,95.38,TPE-guided
+HBAN19_B45,12,2,0,10,316.61,TPE-guided
+HBAN19_B46,12,0,0,,,NA (no valid trial in log)
+HBAN19_B47,12,2,0,11,84.66,TPE-guided
+HBAN19_B48,12,3,2,5,99.13,random start-up
+HPIN1_B49,12,2,0,11,99.32,TPE-guided
+HPIN1_B50,12,2,0,11,103.74,TPE-guided
+HPIN1_B51,12,5,3,7,91.72,random start-up
+HPIN1_B52,12,4,2,6,93.07,random start-up
+HBAN8_B53,12,4,3,7,78.6,random start-up
+HBAN8_B54,12,3,2,11,54.94,TPE-guided
+HBAN8_B55,12,3,2,7,71.09,random start-up
+HBAN8_B56,20,6,2,7,87.86,random start-up

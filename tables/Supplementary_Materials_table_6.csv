@@ -1,0 +1,29 @@
+Barcode,Isolate,Expected species,Sanger reference usable,GPU OTUs,GPU species rank,GPU species with binomial,GPU genus rank,GPU unassigned,GPU total reads,GPU dominant species by reads,GPU pct reads in expected species,GPU species correct reads rule,GPU genus correct
+B25,HPI25,Rhizopus stolonifer,False,10,10,10,0,0,2079.0,Rhizopus stolonifer,100.0,True,True
+B26,HPI25,Rhizopus stolonifer,False,8,8,8,0,0,2378.0,Rhizopus stolonifer,100.0,True,True
+B29,HP7,Rhizopus stolonifer,False,12,11,11,0,1,2753.0,Rhizopus stolonifer,92.7,True,True
+B30,HP7,Rhizopus stolonifer,False,10,9,9,1,0,2360.0,Rhizopus stolonifer,97.0,True,True
+B31,HP7,Rhizopus stolonifer,False,8,8,8,0,0,1596.0,Rhizopus stolonifer,100.0,True,True
+B32,HP7,Rhizopus stolonifer,False,10,10,10,0,0,1840.0,Rhizopus stolonifer,100.0,True,True
+B33,HBAN14,Rhizopus stolonifer,False,5,5,5,0,0,1382.0,Rhizopus stolonifer,100.0,True,True
+B34,HBAN14,Rhizopus stolonifer,False,5,5,5,0,0,1675.0,Rhizopus stolonifer,100.0,True,True
+B35,HBAN14,Rhizopus stolonifer,False,6,6,6,0,0,733.0,Rhizopus stolonifer,100.0,True,True
+B36,HBAN14,Rhizopus stolonifer,False,2,0,0,2,0,0.0,,0.0,False,True
+B37,HPI23,Aspergillus niger,True,4,4,3,0,0,3298.0,Aspergillus tubingensis,0.0,False,True
+B38,HPI23,Aspergillus niger,True,4,4,4,0,0,576.0,Aspergillus tubingensis,41.1,False,True
+B40,HPI23,Aspergillus niger,True,8,8,7,0,0,1966.0,Aspergillus tubingensis,25.4,False,True
+B41,HP9,Aspergillus niger,True,7,7,7,0,0,1749.0,Aspergillus niger,82.3,True,True
+B43,HP9,Aspergillus niger,True,2,2,2,0,0,800.0,Aspergillus niger,100.0,True,True
+B44,HP9,Aspergillus niger,True,3,3,2,0,0,1091.0,Aspergillus niger,65.2,True,True
+B45,HBAN19,Aspergillus niger,True,3,3,3,0,0,505.0,Aspergillus niger,60.0,True,True
+B46,HBAN19,Aspergillus niger,True,2,2,1,0,0,205.0,Aspergillus niger,80.5,True,True
+B47,HBAN19,Aspergillus niger,True,2,2,2,0,0,277.0,Aspergillus niger,100.0,True,True
+B48,HBAN19,Aspergillus niger,True,7,7,7,0,0,5744.0,Aspergillus niger,94.4,True,True
+B49,HPIÑ1,Cladosporium cladosporioides,False,4,4,3,0,0,535.0,Cladosporium pseudocladosporioides,7.7,False,True
+B50,HPIÑ1,Cladosporium cladosporioides,False,6,6,3,0,0,2364.0,Cladosporium pseudocladosporioides,0.0,False,True
+B51,HPIÑ1,Cladosporium cladosporioides,False,9,9,2,0,0,2722.0,Fungi sp,6.1,False,False
+B52,HPIÑ1,Cladosporium cladosporioides,False,9,9,7,0,0,1891.0,Cladosporium cladosporioides,44.8,True,True
+B53,HBAN8,Cladosporium cladosporioides,True,6,6,4,0,0,2783.0,Cladosporium cladosporioides,45.6,True,True
+B54,HBAN8,Cladosporium cladosporioides,True,8,7,4,0,1,1952.0,Dothideomycetes sp,16.6,False,True
+B55,HBAN8,Cladosporium cladosporioides,True,1,1,1,0,0,162.0,Cladosporium tenuissimum,0.0,False,True
+B56,HBAN8,Cladosporium cladosporioides,True,10,9,8,1,0,1938.0,Cladosporium tenuissimum,20.8,False,True

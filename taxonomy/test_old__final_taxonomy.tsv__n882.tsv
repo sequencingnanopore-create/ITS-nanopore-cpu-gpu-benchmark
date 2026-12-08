@@ -1,0 +1,882 @@
+qseqid	rule	method	genus	species	confidence
+HBAN14_B33__consensus_cluster_10	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HBAN14_B33__consensus_cluster_14	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HBAN14_B33__consensus_cluster_15	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93
+HBAN14_B33__consensus_cluster_16	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.9943
+HBAN14_B33__consensus_cluster_28	B	BLAST_genus	Rhizopus		98.67490000000001
+HBAN14_B33__consensus_cluster_29	Fallback	Fungi_sp	Fungi		0.0
+HBAN14_B33__consensus_cluster_37	Fallback	Fungi_sp	Fungi		0.0
+HBAN14_B33__consensus_cluster_38	Fallback	Fungi_sp	Fungi		0.0
+HBAN14_B33__consensus_cluster_4	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HBAN14_B33__consensus_cluster_47	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5396
+HBAN14_B33__consensus_cluster_5	C	SINTAX_genus	Rhizopus		0.92
+HBAN14_B33__consensus_cluster_50	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B33__consensus_cluster_59	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B33__consensus_cluster_65	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2442
+HBAN14_B33__consensus_cluster_67	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.3265
+HBAN14_B33__consensus_cluster_7	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B33__consensus_cluster_71	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8585
+HBAN14_B33__consensus_cluster_77	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6582
+HBAN14_B33__consensus_cluster_8	B	BLAST_genus	Rhizopus		97.5453
+HBAN14_B33__consensus_cluster_83	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4986
+HBAN14_B33__consensus_cluster_9	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.96860000000001
+HBAN14_B33__consensus_cluster_93	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8736
+HBAN14_B34__consensus_cluster_0	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B34__consensus_cluster_1	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.5404
+HBAN14_B34__consensus_cluster_12	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.0031
+HBAN14_B34__consensus_cluster_129	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2634
+HBAN14_B34__consensus_cluster_130	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3663
+HBAN14_B34__consensus_cluster_136	B	BLAST_genus	Rhizopus		95.97540000000001
+HBAN14_B34__consensus_cluster_15	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5682
+HBAN14_B34__consensus_cluster_2	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.04010000000001
+HBAN14_B34__consensus_cluster_34	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	99.00219999999999
+HBAN14_B34__consensus_cluster_56	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1279
+HBAN14_B34__consensus_cluster_63	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.5522
+HBAN14_B34__consensus_cluster_66	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7328
+HBAN14_B34__consensus_cluster_67	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8772
+HBAN14_B35__consensus_cluster_0	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B35__consensus_cluster_109	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.27250000000001
+HBAN14_B35__consensus_cluster_112	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B35__consensus_cluster_115	B	BLAST_genus	Rhizopus		96.3021
+HBAN14_B35__consensus_cluster_12	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1764
+HBAN14_B35__consensus_cluster_130	B	BLAST_genus	Rhizopus		95.41
+HBAN14_B35__consensus_cluster_14	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.7354
+HBAN14_B35__consensus_cluster_143	B	BLAST_genus	Rhizopus		97.7677
+HBAN14_B35__consensus_cluster_149	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HBAN14_B35__consensus_cluster_161	B	BLAST_genus	Rhizopus		95.3747
+HBAN14_B35__consensus_cluster_17	B	BLAST_genus	Rhizopus		96.7603
+HBAN14_B35__consensus_cluster_171	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4534
+HBAN14_B35__consensus_cluster_196	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	99.0116
+HBAN14_B35__consensus_cluster_198	B	BLAST_genus	Rhizopus		95.6304
+HBAN14_B35__consensus_cluster_219	B	BLAST_genus	Rhizopus		96.0821
+HBAN14_B35__consensus_cluster_22	B	BLAST_genus	Rhizopus		97.86580000000001
+HBAN14_B35__consensus_cluster_240	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HBAN14_B35__consensus_cluster_26	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3255
+HBAN14_B35__consensus_cluster_276	Fallback	Fungi_sp	Fungi		0.0
+HBAN14_B35__consensus_cluster_282	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.18039999999999
+HBAN14_B35__consensus_cluster_283	B	BLAST_genus	Rhizopus		97.19574999999999
+HBAN14_B35__consensus_cluster_292	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.25789999999999
+HBAN14_B35__consensus_cluster_302	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5376
+HBAN14_B35__consensus_cluster_314	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HBAN14_B35__consensus_cluster_343	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7123
+HBAN14_B35__consensus_cluster_357	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.237
+HBAN14_B35__consensus_cluster_39	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.42269999999999
+HBAN14_B35__consensus_cluster_393	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1707
+HBAN14_B35__consensus_cluster_5	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HBAN14_B35__consensus_cluster_7	B	BLAST_genus	Rhizopus		97.11725
+HBAN14_B35__consensus_cluster_71	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HBAN14_B35__consensus_cluster_79	B	BLAST_genus	Rhizopus		96.58000000000001
+HBAN14_B35__consensus_cluster_82	B	BLAST_genus	Rhizopus		97.0175
+HBAN14_B36__consensus_cluster_103	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9179
+HBAN14_B36__consensus_cluster_201	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HBAN14_B36__consensus_cluster_237	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1273
+HBAN14_B36__consensus_cluster_287	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.49210000000001
+HBAN14_B36__consensus_cluster_313	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.4289
+HBAN14_B36__consensus_cluster_329	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.4057
+HBAN14_B36__consensus_cluster_387	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2167
+HBAN14_B36__consensus_cluster_444	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4355
+HBAN14_B36__consensus_cluster_5	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93
+HBAN19_B45__consensus_cluster_25	A	BLAST_species	Aspergillus	Aspergillus_sp	99.129
+HBAN19_B47__consensus_cluster_1	A	BLAST_species	Aspergillus	Aspergillus_sp	98.942
+HBAN19_B47__consensus_cluster_15	B	BLAST_genus	Aspergillus		97.99281818181818
+HBAN19_B47__consensus_cluster_29	A	BLAST_species	Aspergillus	Aspergillus_niger	98.2553
+HBAN19_B47__consensus_cluster_34	C	SINTAX_genus	Aspergillus		0.96
+HBAN19_B47__consensus_cluster_44	A	BLAST_species	Aspergillus	Aspergillus_niger	97.8130909090909
+HBAN19_B47__consensus_cluster_45	C	SINTAX_genus	Aspergillus		0.99
+HBAN19_B47__consensus_cluster_6	A	BLAST_species	Aspergillus	Aspergillus_sp	98.2597
+HBAN19_B47__consensus_cluster_9	C	SINTAX_genus	Aspergillus		0.95
+HBAN19_B48__consensus_cluster_140	B	BLAST_genus	Aspergillus		97.98780000000001
+HBAN19_B48__consensus_cluster_179	A	BLAST_species	Aspergillus	Aspergillus_niger	98.37530000000001
+HBAN19_B48__consensus_cluster_193	A	BLAST_species	Aspergillus	Aspergillus_niger	98.6042
+HBAN19_B48__consensus_cluster_236	B	BLAST_genus	Aspergillus		98.3964
+HBAN19_B48__consensus_cluster_237	A	BLAST_species	Aspergillus	Aspergillus_sp	98.5556
+HBAN19_B48__consensus_cluster_254	C	SINTAX_genus	Aspergillus		0.99
+HBAN19_B48__consensus_cluster_298	A	BLAST_species	Aspergillus	Aspergillus_niger	97.917
+HBAN19_B48__consensus_cluster_311	A	BLAST_species	Aspergillus	Aspergillus_sp	98.793
+HBAN19_B48__consensus_cluster_44	A	BLAST_species	Aspergillus	Aspergillus_sp	99.106
+HBAN19_B48__consensus_cluster_48	A	BLAST_species	Aspergillus	Aspergillus_sp	98.574
+HBAN19_B48__consensus_cluster_49	A	BLAST_species	Aspergillus	Aspergillus_awamori	97.931
+HBAN19_B48__consensus_cluster_62	B	BLAST_genus	Aspergillus		97.24809090909092
+HBAN19_B48__consensus_cluster_67	A	BLAST_species	Aspergillus	Aspergillus_sp	98.589
+HBAN19_B48__consensus_cluster_69	B	BLAST_genus	Aspergillus		98.29463636363636
+HBAN19_B48__consensus_cluster_9	C	SINTAX_genus	Aspergillus		0.98
+HBAN19_B48__consensus_cluster_90	A	BLAST_species	Aspergillus	Aspergillus_niger	98.6092
+HBAN19_B48__consensus_cluster_986	A	BLAST_species	Aspergillus	Aspergillus_niger	98.7832
+HBAN8_B53__consensus_cluster_0	Fallback	Fungi_sp	Fungi		0.0
+HBAN8_B53__consensus_cluster_1	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.398
+HBAN8_B53__consensus_cluster_10	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.551
+HBAN8_B53__consensus_cluster_13	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.613
+HBAN8_B53__consensus_cluster_16	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.597
+HBAN8_B53__consensus_cluster_2	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.432
+HBAN8_B53__consensus_cluster_20	A	BLAST_species	Cladosporium	Cladosporium_colombiae	98.9836
+HBAN8_B53__consensus_cluster_21	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	100.0
+HBAN8_B53__consensus_cluster_27	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.618
+HBAN8_B53__consensus_cluster_3	A	BLAST_species	Cladosporium	Cladosporium_colocasiae	99.002
+HBAN8_B53__consensus_cluster_40	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.809
+HBAN8_B53__consensus_cluster_43	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.78900000000002
+HBAN8_B53__consensus_cluster_76	Fallback	Fungi_sp	Fungi		0.0
+HBAN8_B53__consensus_cluster_8	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	98.881
+HBAN8_B54__consensus_cluster_10	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.426
+HBAN8_B54__consensus_cluster_2	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.8013
+HBAN8_B54__consensus_cluster_3	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.609
+HBAN8_B54__consensus_cluster_6	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.604
+HBAN8_B54__consensus_cluster_8	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.809
+HBAN8_B55__consensus_cluster_0	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.609
+HBAN8_B55__consensus_cluster_1	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.618
+HBAN8_B55__consensus_cluster_2	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	97.3882
+HBAN8_B55__consensus_cluster_4	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	98.851
+HBAN8_B56__consensus_cluster_13	Fallback	Fungi_sp	Fungi		0.0
+HBAN8_B56__consensus_cluster_14	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	98.776
+HBAN8_B56__consensus_cluster_2	A	BLAST_species	Cladosporium	Cladosporium_oxysporum	99.7972
+HBAN8_B56__consensus_cluster_23	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.25229999999999
+HBAN8_B56__consensus_cluster_27	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.618
+HBAN8_B56__consensus_cluster_3	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.601
+HBAN8_B56__consensus_cluster_42	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.598
+HBAN8_B56__consensus_cluster_47	B	BLAST_genus	Cladosporium		96.83975
+HBAN8_B56__consensus_cluster_5	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.609
+HBAN8_B56__consensus_cluster_53	B	BLAST_genus	Cladosporium		98.6337
+HBAN8_B56__consensus_cluster_6	B	BLAST_genus	Cladosporium		99.803
+HBAN8_B56__consensus_cluster_69	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.237
+HBAN8_B56__consensus_cluster_9	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.248
+HP7_B29__consensus_cluster_0	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.28139999999999
+HP7_B29__consensus_cluster_1	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_10	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_100	B	BLAST_genus	Rhizopus		96.1357
+HP7_B29__consensus_cluster_1002	B	BLAST_genus	Rhizopus		94.0144
+HP7_B29__consensus_cluster_101	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_1012	B	BLAST_genus	Rhizopus		97.5249
+HP7_B29__consensus_cluster_1016	B	BLAST_genus	Rhizopus		95.6832
+HP7_B29__consensus_cluster_1023	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_103	B	BLAST_genus	Rhizopus		98.3837
+HP7_B29__consensus_cluster_1033	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.92
+HP7_B29__consensus_cluster_104	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9117
+HP7_B29__consensus_cluster_1048	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_1049	B	BLAST_genus	Rhizopus		96.5322
+HP7_B29__consensus_cluster_106	C	SINTAX_genus	Rhizopus		0.95
+HP7_B29__consensus_cluster_1073	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1081	B	BLAST_genus	Rhizopus		96.7004
+HP7_B29__consensus_cluster_1086	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1088	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_1090	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.436
+HP7_B29__consensus_cluster_1096	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.5143
+HP7_B29__consensus_cluster_1099	B	BLAST_genus	Rhizopus		96.98859999999999
+HP7_B29__consensus_cluster_1106	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.76180000000001
+HP7_B29__consensus_cluster_1114	B	BLAST_genus	Rhizopus		96.0544
+HP7_B29__consensus_cluster_112	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_1130	B	BLAST_genus	Rhizopus		96.6366
+HP7_B29__consensus_cluster_114	B	BLAST_genus	Rhizopus		96.44300000000001
+HP7_B29__consensus_cluster_1142	B	BLAST_genus	Rhizopus		96.84349999999999
+HP7_B29__consensus_cluster_1145	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1149	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.80850000000001
+HP7_B29__consensus_cluster_115	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1154	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1156	B	BLAST_genus	Rhizopus		96.26650000000001
+HP7_B29__consensus_cluster_1159	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.06739999999999
+HP7_B29__consensus_cluster_116	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1178	B	BLAST_genus	Rhizopus		95.4447
+HP7_B29__consensus_cluster_119	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1195	B	BLAST_genus	Rhizopus		95.1341
+HP7_B29__consensus_cluster_120	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7039
+HP7_B29__consensus_cluster_121	B	BLAST_genus	Rhizopus		95.126
+HP7_B29__consensus_cluster_1214	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1235	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_1242	B	BLAST_genus	Rhizopus		98.1482
+HP7_B29__consensus_cluster_1254	B	BLAST_genus	Rhizopus		95.1361
+HP7_B29__consensus_cluster_1287	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HP7_B29__consensus_cluster_1300	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1306	B	BLAST_genus	Rhizopus		96.6046
+HP7_B29__consensus_cluster_132	B	BLAST_genus	Rhizopus		96.8322
+HP7_B29__consensus_cluster_133	B	BLAST_genus	Rhizopus		94.2207
+HP7_B29__consensus_cluster_1336	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1339	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_136	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.4391
+HP7_B29__consensus_cluster_1367	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_1374	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_1391	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3711
+HP7_B29__consensus_cluster_1401	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1427	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_1432	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.4057
+HP7_B29__consensus_cluster_1446	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1315
+HP7_B29__consensus_cluster_145	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.86959999999999
+HP7_B29__consensus_cluster_1468	B	BLAST_genus	Rhizopus		95.6407
+HP7_B29__consensus_cluster_1472	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1716
+HP7_B29__consensus_cluster_1499	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_1502	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HP7_B29__consensus_cluster_1503	B	BLAST_genus	Rhizopus		95.1397
+HP7_B29__consensus_cluster_1507	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2294
+HP7_B29__consensus_cluster_1520	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1793
+HP7_B29__consensus_cluster_1522	B	BLAST_genus	Rhizopus		94.81960000000001
+HP7_B29__consensus_cluster_153	B	BLAST_genus	Rhizopus		96.2963
+HP7_B29__consensus_cluster_1534	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5537
+HP7_B29__consensus_cluster_1550	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1551	B	BLAST_genus	Rhizopus		96.87429999999999
+HP7_B29__consensus_cluster_1559	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1577	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_1589	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1591	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4386
+HP7_B29__consensus_cluster_1596	B	BLAST_genus	Rhizopus		97.5244
+HP7_B29__consensus_cluster_160	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1604	B	BLAST_genus	Rhizopus		96.0221
+HP7_B29__consensus_cluster_1605	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1613	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_163	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_1658	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_166	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.69460000000001
+HP7_B29__consensus_cluster_1685	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1687	B	BLAST_genus	Rhizopus		95.85040000000001
+HP7_B29__consensus_cluster_1696	B	BLAST_genus	Rhizopus		98.5573
+HP7_B29__consensus_cluster_172	B	BLAST_genus	Rhizopus		94.4663
+HP7_B29__consensus_cluster_1737	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4449
+HP7_B29__consensus_cluster_1748	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.02669999999999
+HP7_B29__consensus_cluster_1769	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.0951
+HP7_B29__consensus_cluster_1777	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1781	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HP7_B29__consensus_cluster_1788	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_179	B	BLAST_genus	Rhizopus		94.9676
+HP7_B29__consensus_cluster_1790	B	BLAST_genus	Rhizopus		95.2837
+HP7_B29__consensus_cluster_1808	B	BLAST_genus	Rhizopus		97.32509999999999
+HP7_B29__consensus_cluster_1858	B	BLAST_genus	Rhizopus		95.2257
+HP7_B29__consensus_cluster_1860	B	BLAST_genus	Rhizopus		95.7719
+HP7_B29__consensus_cluster_1867	B	BLAST_genus	Rhizopus		95.5463
+HP7_B29__consensus_cluster_190	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1930	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_1963	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_1969	B	BLAST_genus	Rhizopus		96.2213
+HP7_B29__consensus_cluster_1978	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1456
+HP7_B29__consensus_cluster_204	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_2063	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_207	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9961
+HP7_B29__consensus_cluster_211	B	BLAST_genus	Rhizopus		94.4873
+HP7_B29__consensus_cluster_2113	B	BLAST_genus	Rhizopus		95.9758
+HP7_B29__consensus_cluster_2136	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_214	B	BLAST_genus	Rhizopus		96.5837
+HP7_B29__consensus_cluster_2154	B	BLAST_genus	Rhizopus		96.6858
+HP7_B29__consensus_cluster_2276	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6506
+HP7_B29__consensus_cluster_2278	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_231	B	BLAST_genus	Rhizopus		96.8366
+HP7_B29__consensus_cluster_2317	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.20570000000001
+HP7_B29__consensus_cluster_241	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HP7_B29__consensus_cluster_245	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_247	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_255	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_264	B	BLAST_genus	Rhizopus		96.7003
+HP7_B29__consensus_cluster_269	B	BLAST_genus	Rhizopus		96.3034
+HP7_B29__consensus_cluster_270	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_271	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_276	B	BLAST_genus	Rhizopus		96.716
+HP7_B29__consensus_cluster_278	B	BLAST_genus	Rhizopus		94.0087
+HP7_B29__consensus_cluster_294	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_296	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_298	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_3	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_300	B	BLAST_genus	Rhizopus		96.4423
+HP7_B29__consensus_cluster_304	B	BLAST_genus	Rhizopus		95.9167
+HP7_B29__consensus_cluster_31	B	BLAST_genus	Rhizopus		94.95570000000001
+HP7_B29__consensus_cluster_313	B	BLAST_genus	Rhizopus		97.54769999999999
+HP7_B29__consensus_cluster_316	B	BLAST_genus	Rhizopus		96.8731
+HP7_B29__consensus_cluster_322	B	BLAST_genus	Rhizopus		96.6634
+HP7_B29__consensus_cluster_324	B	BLAST_genus	Rhizopus		95.0652
+HP7_B29__consensus_cluster_328	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_329	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.94210000000001
+HP7_B29__consensus_cluster_33	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93
+HP7_B29__consensus_cluster_330	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_332	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_341	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_345	B	BLAST_genus	Rhizopus		96.7065
+HP7_B29__consensus_cluster_346	B	BLAST_genus	Rhizopus		99.21079999999999
+HP7_B29__consensus_cluster_353	B	BLAST_genus	Rhizopus		96.0255
+HP7_B29__consensus_cluster_373	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.85600000000001
+HP7_B29__consensus_cluster_376	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_38	B	BLAST_genus	Rhizopus		97.4133
+HP7_B29__consensus_cluster_381	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_391	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5373
+HP7_B29__consensus_cluster_396	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_4	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_40	B	BLAST_genus	Rhizopus		96.63300000000001
+HP7_B29__consensus_cluster_406	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2446
+HP7_B29__consensus_cluster_408	B	BLAST_genus	Rhizopus		95.115
+HP7_B29__consensus_cluster_410	B	BLAST_genus	Rhizopus		96.3746
+HP7_B29__consensus_cluster_415	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2525
+HP7_B29__consensus_cluster_435	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_437	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_441	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6789
+HP7_B29__consensus_cluster_457	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_459	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_462	B	BLAST_genus	Rhizopus		96.7473
+HP7_B29__consensus_cluster_465	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_481	B	BLAST_genus	Rhizopus		96.8395
+HP7_B29__consensus_cluster_482	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_487	B	BLAST_genus	Rhizopus		94.848
+HP7_B29__consensus_cluster_490	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_5	B	BLAST_genus	Rhizopus		96.95009999999999
+HP7_B29__consensus_cluster_502	B	BLAST_genus	Rhizopus		96.8831
+HP7_B29__consensus_cluster_510	B	BLAST_genus	Rhizopus		95.3059
+HP7_B29__consensus_cluster_522	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_528	B	BLAST_genus	Rhizopus		94.5793
+HP7_B29__consensus_cluster_529	B	BLAST_genus	Rhizopus		96.9581
+HP7_B29__consensus_cluster_539	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HP7_B29__consensus_cluster_54	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2646
+HP7_B29__consensus_cluster_542	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HP7_B29__consensus_cluster_548	B	BLAST_genus	Rhizopus		95.14099999999999
+HP7_B29__consensus_cluster_550	B	BLAST_genus	Rhizopus		96.2116
+HP7_B29__consensus_cluster_552	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_563	B	BLAST_genus	Rhizopus		94.6563
+HP7_B29__consensus_cluster_57	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_570	B	BLAST_genus	Rhizopus		95.8254
+HP7_B29__consensus_cluster_572	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_576	B	BLAST_genus	Rhizopus		94.348
+HP7_B29__consensus_cluster_581	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.06530000000001
+HP7_B29__consensus_cluster_582	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4516
+HP7_B29__consensus_cluster_594	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7781
+HP7_B29__consensus_cluster_599	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2907
+HP7_B29__consensus_cluster_608	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_609	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.9
+HP7_B29__consensus_cluster_619	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_62	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8621
+HP7_B29__consensus_cluster_621	B	BLAST_genus	Rhizopus		96.8543
+HP7_B29__consensus_cluster_622	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.21459999999999
+HP7_B29__consensus_cluster_626	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HP7_B29__consensus_cluster_628	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_632	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_64	B	BLAST_genus	Rhizopus		94.0803
+HP7_B29__consensus_cluster_641	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.91
+HP7_B29__consensus_cluster_643	B	BLAST_genus	Rhizopus		96.8639
+HP7_B29__consensus_cluster_647	B	BLAST_genus	Rhizopus		94.2782
+HP7_B29__consensus_cluster_648	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_658	B	BLAST_genus	Rhizopus		97.26750000000001
+HP7_B29__consensus_cluster_664	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_670	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.0229
+HP7_B29__consensus_cluster_671	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_675	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HP7_B29__consensus_cluster_680	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_684	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_685	B	BLAST_genus	Rhizopus		94.9949
+HP7_B29__consensus_cluster_69	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_692	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_70	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_700	B	BLAST_genus	Rhizopus		96.848
+HP7_B29__consensus_cluster_706	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_707	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_72	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2844
+HP7_B29__consensus_cluster_720	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_729	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_733	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_738	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1929
+HP7_B29__consensus_cluster_74	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.142
+HP7_B29__consensus_cluster_745	B	BLAST_genus	Rhizopus		96.7437
+HP7_B29__consensus_cluster_75	B	BLAST_genus	Rhizopus		94.106
+HP7_B29__consensus_cluster_755	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9472
+HP7_B29__consensus_cluster_766	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_768	B	BLAST_genus	Rhizopus		94.10979999999999
+HP7_B29__consensus_cluster_777	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_781	B	BLAST_genus	Rhizopus		94.432
+HP7_B29__consensus_cluster_782	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4842
+HP7_B29__consensus_cluster_783	B	BLAST_genus	Rhizopus		95.34360000000001
+HP7_B29__consensus_cluster_784	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_785	B	BLAST_genus	Rhizopus		96.7765
+HP7_B29__consensus_cluster_794	B	BLAST_genus	Rhizopus		95.86420000000001
+HP7_B29__consensus_cluster_795	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.0793
+HP7_B29__consensus_cluster_796	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.02329999999999
+HP7_B29__consensus_cluster_798	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_807	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B29__consensus_cluster_812	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_816	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.65549999999999
+HP7_B29__consensus_cluster_818	B	BLAST_genus	Rhizopus		96.2923
+HP7_B29__consensus_cluster_858	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_86	B	BLAST_genus	Rhizopus		96.6012
+HP7_B29__consensus_cluster_863	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_872	B	BLAST_genus	Rhizopus		96.1399
+HP7_B29__consensus_cluster_901	B	BLAST_genus	Rhizopus		97.7889
+HP7_B29__consensus_cluster_911	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_915	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_928	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B29__consensus_cluster_933	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_94	Fallback	Fungi_sp	Fungi		0.0
+HP7_B29__consensus_cluster_947	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2831
+HP7_B29__consensus_cluster_95	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B29__consensus_cluster_961	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9816
+HP7_B29__consensus_cluster_971	B	BLAST_genus	Rhizopus		96.5181
+HP7_B29__consensus_cluster_975	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7769
+HP7_B29__consensus_cluster_979	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B29__consensus_cluster_983	B	BLAST_genus	Rhizopus		94.6576
+HP7_B29__consensus_cluster_989	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.41990000000001
+HP7_B29__consensus_cluster_995	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B30__consensus_cluster_100	B	BLAST_genus	Rhizopus		95.7014
+HP7_B30__consensus_cluster_102	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2597
+HP7_B30__consensus_cluster_110	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_112	B	BLAST_genus	Rhizopus		95.9755
+HP7_B30__consensus_cluster_126	B	BLAST_genus	Rhizopus		96.0216
+HP7_B30__consensus_cluster_133	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6289
+HP7_B30__consensus_cluster_146	Fallback	Fungi_sp	Fungi		0.0
+HP7_B30__consensus_cluster_15	B	BLAST_genus	Rhizopus		96.9097
+HP7_B30__consensus_cluster_150	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HP7_B30__consensus_cluster_155	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_16	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_162	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B30__consensus_cluster_17	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HP7_B30__consensus_cluster_171	Fallback	Fungi_sp	Fungi		0.0
+HP7_B30__consensus_cluster_174	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.81559999999999
+HP7_B30__consensus_cluster_184	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_203	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7022
+HP7_B30__consensus_cluster_216	B	BLAST_genus	Rhizopus		96.5522
+HP7_B30__consensus_cluster_217	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7868
+HP7_B30__consensus_cluster_221	Fallback	Fungi_sp	Fungi		0.0
+HP7_B30__consensus_cluster_227	B	BLAST_genus	Rhizopus		96.8929
+HP7_B30__consensus_cluster_238	C	SINTAX_genus	Rhizopus		0.9
+HP7_B30__consensus_cluster_244	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.093
+HP7_B30__consensus_cluster_265	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HP7_B30__consensus_cluster_27	B	BLAST_genus	Rhizopus		97.6481
+HP7_B30__consensus_cluster_275	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HP7_B30__consensus_cluster_28	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HP7_B30__consensus_cluster_3	Fallback	Fungi_sp	Fungi		0.0
+HP7_B30__consensus_cluster_305	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6772
+HP7_B30__consensus_cluster_325	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6245
+HP7_B30__consensus_cluster_327	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HP7_B30__consensus_cluster_331	Fallback	Fungi_sp	Fungi		0.0
+HP7_B30__consensus_cluster_338	B	BLAST_genus	Rhizopus		96.2393
+HP7_B30__consensus_cluster_356	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.676
+HP7_B30__consensus_cluster_357	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_358	B	BLAST_genus	Rhizopus		95.5224
+HP7_B30__consensus_cluster_359	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9627
+HP7_B30__consensus_cluster_361	B	BLAST_genus	Rhizopus		96.91290000000001
+HP7_B30__consensus_cluster_368	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_384	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2141
+HP7_B30__consensus_cluster_4	B	BLAST_genus	Rhizopus		96.3352
+HP7_B30__consensus_cluster_409	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.7064
+HP7_B30__consensus_cluster_411	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8169
+HP7_B30__consensus_cluster_42	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HP7_B30__consensus_cluster_43	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.0128
+HP7_B30__consensus_cluster_459	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_48	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_5	B	BLAST_genus	Rhizopus		96.6424
+HP7_B30__consensus_cluster_50	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_516	B	BLAST_genus	Rhizopus		96.01180000000001
+HP7_B30__consensus_cluster_52	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.64160000000001
+HP7_B30__consensus_cluster_522	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.96990000000001
+HP7_B30__consensus_cluster_532	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1077
+HP7_B30__consensus_cluster_549	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.0067
+HP7_B30__consensus_cluster_559	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.9005
+HP7_B30__consensus_cluster_575	B	BLAST_genus	Rhizopus		96.60220000000001
+HP7_B30__consensus_cluster_61	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3924
+HP7_B30__consensus_cluster_628	Fallback	Fungi_sp	Fungi		0.0
+HP7_B30__consensus_cluster_77	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_8	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B30__consensus_cluster_81	B	BLAST_genus	Rhizopus		96.47819999999999
+HP7_B30__consensus_cluster_83	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.09790000000001
+HP7_B30__consensus_cluster_90	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.638
+HP7_B30__consensus_cluster_97	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.97
+HP7_B31__consensus_cluster_1104	Fallback	Fungi_sp	Fungi		0.0
+HP7_B31__consensus_cluster_1298	B	BLAST_genus	Rhizopus		96.5232
+HP7_B31__consensus_cluster_134	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B31__consensus_cluster_1414	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3252
+HP7_B31__consensus_cluster_1759	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HP7_B31__consensus_cluster_1772	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.31890000000001
+HP7_B31__consensus_cluster_2	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.31649999999999
+HP7_B31__consensus_cluster_233	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.74629999999999
+HP7_B31__consensus_cluster_331	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HP7_B31__consensus_cluster_34	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93
+HP7_B31__consensus_cluster_382	C	SINTAX_genus	Rhizopus		0.93
+HP7_B31__consensus_cluster_43	Fallback	Fungi_sp	Fungi		0.0
+HP7_B31__consensus_cluster_453	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8027
+HP7_B31__consensus_cluster_623	Fallback	Fungi_sp	Fungi		0.0
+HP7_B31__consensus_cluster_636	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.6823
+HP7_B31__consensus_cluster_638	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.76910000000001
+HP7_B31__consensus_cluster_74	C	SINTAX_species	Mucor	Mucor_lilianae	0.94
+HP7_B31__consensus_cluster_755	Fallback	Fungi_sp	Fungi		0.0
+HP7_B31__consensus_cluster_759	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.1163
+HP7_B31__consensus_cluster_900	Fallback	Fungi_sp	Fungi		0.0
+HP7_B32__consensus_cluster_1023	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5509
+HP9_B41__consensus_cluster_6	A	BLAST_species	Aspergillus	Aspergillus_sp	98.448
+HP9_B41__consensus_cluster_7	A	BLAST_species	Aspergillus	Aspergillus_niger	98.435
+HP9_B41__consensus_cluster_96	A	BLAST_species	Aspergillus	Aspergillus_sp	98.599
+HP9_B43__consensus_cluster_1	C	SINTAX_genus	Aspergillus		0.95
+HP9_B43__consensus_cluster_100	B	BLAST_genus	Aspergillus		95.44845454545454
+HP9_B43__consensus_cluster_102	A	BLAST_species	Aspergillus	Aspergillus_niger	98.6543
+HP9_B43__consensus_cluster_106	C	SINTAX_genus	Aspergillus		0.98
+HP9_B43__consensus_cluster_116	C	SINTAX_genus	Aspergillus		0.93
+HP9_B43__consensus_cluster_123	C	SINTAX_genus	Aspergillus		0.99
+HP9_B43__consensus_cluster_126	A	BLAST_species	Aspergillus	Aspergillus_niger	98.3268
+HP9_B43__consensus_cluster_129	A	BLAST_species	Aspergillus	Aspergillus_niger	98.7322
+HP9_B43__consensus_cluster_13	C	SINTAX_genus	Aspergillus		0.93
+HP9_B43__consensus_cluster_132	A	BLAST_species	Aspergillus	Aspergillus_niger	98.8938
+HP9_B43__consensus_cluster_134	B	BLAST_genus	Aspergillus		97.21959999999999
+HP9_B43__consensus_cluster_136	C	SINTAX_genus	Aspergillus		0.99
+HP9_B43__consensus_cluster_137	C	SINTAX_genus	Aspergillus		1.0
+HP9_B43__consensus_cluster_139	C	SINTAX_genus	Aspergillus		1.0
+HP9_B43__consensus_cluster_146	C	SINTAX_genus	Aspergillus		0.92
+HP9_B43__consensus_cluster_147	B	BLAST_genus	Aspergillus		96.33040000000001
+HP9_B43__consensus_cluster_149	A	BLAST_species	Aspergillus	Aspergillus_sp	98.39
+HP9_B43__consensus_cluster_171	A	BLAST_species	Aspergillus	Aspergillus_niger	97.3715
+HP9_B43__consensus_cluster_178	B	BLAST_genus	Aspergillus		98.18620000000001
+HP9_B43__consensus_cluster_179	A	BLAST_species	Aspergillus	Aspergillus_niger	98.30690000000001
+HP9_B43__consensus_cluster_18	Fallback	Fungi_sp	Fungi		0.0
+HP9_B43__consensus_cluster_180	B	BLAST_genus	Aspergillus		96.3762
+HP9_B43__consensus_cluster_188	B	BLAST_genus	Aspergillus		96.56818181818181
+HP9_B43__consensus_cluster_194	C	SINTAX_genus	Aspergillus		0.98
+HP9_B43__consensus_cluster_196	A	BLAST_species	Aspergillus	Aspergillus_sp	97.9765
+HP9_B43__consensus_cluster_199	A	BLAST_species	Aspergillus	Aspergillus_niger	97.24879999999999
+HP9_B43__consensus_cluster_201	A	BLAST_species	Aspergillus	Aspergillus_sp	98.448
+HP9_B43__consensus_cluster_202	A	BLAST_species	Aspergillus	Aspergillus_sp	98.5882
+HP9_B43__consensus_cluster_204	A	BLAST_species	Aspergillus	Aspergillus_sp	97.468
+HP9_B43__consensus_cluster_208	A	BLAST_species	Aspergillus	Aspergillus_niger	98.697
+HP9_B43__consensus_cluster_210	C	SINTAX_genus	Aspergillus		1.0
+HP9_B43__consensus_cluster_213	B	BLAST_genus	Aspergillus		98.19969999999999
+HP9_B43__consensus_cluster_219	A	BLAST_species	Aspergillus	Aspergillus_sp	97.2334
+HP9_B43__consensus_cluster_220	B	BLAST_genus	Aspergillus		95.035
+HP9_B43__consensus_cluster_222	C	SINTAX_genus	Aspergillus		0.97
+HP9_B43__consensus_cluster_236	C	SINTAX_genus	Aspergillus		0.9
+HP9_B43__consensus_cluster_238	B	BLAST_genus	Aspergillus		94.62780000000001
+HP9_B43__consensus_cluster_24	B	BLAST_genus	Aspergillus		95.76163636363636
+HP9_B43__consensus_cluster_243	A	BLAST_species	Aspergillus	Aspergillus_sp	98.566
+HP9_B43__consensus_cluster_246	A	BLAST_species	Aspergillus	Aspergillus_sp	97.59263636363636
+HP9_B43__consensus_cluster_250	C	SINTAX_genus	Aspergillus		0.97
+HP9_B43__consensus_cluster_251	B	BLAST_genus	Aspergillus		95.9663
+HP9_B43__consensus_cluster_252	A	BLAST_species	Aspergillus	Aspergillus_sp	98.074
+HP9_B43__consensus_cluster_26	A	BLAST_species	Aspergillus	Aspergillus_niger	98.1732
+HP9_B43__consensus_cluster_265	A	BLAST_species	Aspergillus	Aspergillus_niger	98.54929999999999
+HP9_B43__consensus_cluster_266	B	BLAST_genus	Aspergillus		96.0269
+HP9_B43__consensus_cluster_269	A	BLAST_species	Aspergillus	Aspergillus_niger	97.2976
+HP9_B43__consensus_cluster_274	A	BLAST_species	Aspergillus	Aspergillus_niger	98.77220000000001
+HP9_B43__consensus_cluster_278	A	BLAST_species	Aspergillus	Aspergillus_niger	99.138
+HP9_B43__consensus_cluster_279	A	BLAST_species	Aspergillus	Aspergillus_sp	98.187
+HP9_B43__consensus_cluster_29	C	SINTAX_genus	Aspergillus		0.98
+HP9_B43__consensus_cluster_293	C	SINTAX_genus	Aspergillus		0.98
+HP9_B43__consensus_cluster_294	A	BLAST_species	Aspergillus	Aspergillus_niger	97.5109
+HP9_B43__consensus_cluster_3	C	SINTAX_genus	Aspergillus		0.99
+HP9_B43__consensus_cluster_30	A	BLAST_species	Aspergillus	Aspergillus_sp	98.2553
+HP9_B43__consensus_cluster_305	A	BLAST_species	Aspergillus	Aspergillus_sp	98.618
+HP9_B43__consensus_cluster_31	A	BLAST_species	Aspergillus	Aspergillus_sp	98.23
+HP9_B43__consensus_cluster_320	C	SINTAX_genus	Aspergillus		1.0
+HP9_B43__consensus_cluster_328	A	BLAST_species	Aspergillus	Aspergillus_niger	97.2787
+HP9_B43__consensus_cluster_33	B	BLAST_genus	Aspergillus		95.6906
+HP9_B43__consensus_cluster_34	B	BLAST_genus	Aspergillus		97.3834
+HP9_B43__consensus_cluster_35	Fallback	Fungi_sp	Fungi		0.0
+HP9_B43__consensus_cluster_350	C	SINTAX_genus	Aspergillus		0.99
+HP9_B43__consensus_cluster_366	C	SINTAX_genus	Aspergillus		0.95
+HP9_B43__consensus_cluster_37	A	BLAST_species	Aspergillus	Aspergillus_sp	98.261
+HP9_B43__consensus_cluster_373	B	BLAST_genus	Aspergillus		96.32419999999999
+HP9_B43__consensus_cluster_43	B	BLAST_genus	Aspergillus		95.982
+HP9_B43__consensus_cluster_49	C	SINTAX_genus	Aspergillus		0.99
+HP9_B43__consensus_cluster_5	C	SINTAX_genus	Aspergillus		0.96
+HP9_B43__consensus_cluster_53	Fallback	Fungi_sp	Fungi		0.0
+HP9_B43__consensus_cluster_55	A	BLAST_species	Aspergillus	Aspergillus_niger	97.6072
+HP9_B43__consensus_cluster_57	B	BLAST_genus	Aspergillus		96.6192
+HP9_B43__consensus_cluster_63	B	BLAST_genus	Aspergillus		98.4799
+HP9_B43__consensus_cluster_64	A	BLAST_species	Aspergillus	Aspergillus_sp	98.776
+HP9_B43__consensus_cluster_67	A	BLAST_species	Aspergillus	Aspergillus_niger	97.5635
+HP9_B43__consensus_cluster_71	A	BLAST_species	Aspergillus	Aspergillus_niger	97.927
+HP9_B43__consensus_cluster_73	B	BLAST_genus	Aspergillus		95.893
+HP9_B43__consensus_cluster_75	A	BLAST_species	Aspergillus	Aspergillus_sp	98.117
+HP9_B43__consensus_cluster_77	B	BLAST_genus	Aspergillus		98.48010000000001
+HP9_B43__consensus_cluster_79	A	BLAST_species	Aspergillus	Aspergillus_sp	97.556
+HP9_B43__consensus_cluster_8	C	SINTAX_genus	Aspergillus		1.0
+HP9_B43__consensus_cluster_86	C	SINTAX_genus	Aspergillus		1.0
+HP9_B43__consensus_cluster_87	B	BLAST_genus	Aspergillus		96.5424
+HP9_B43__consensus_cluster_90	B	BLAST_genus	Aspergillus		96.763
+HP9_B44__consensus_cluster_1	A	BLAST_species	Aspergillus	Aspergillus_niger	97.599
+HP9_B44__consensus_cluster_100	A	BLAST_species	Aspergillus	Aspergillus_niger	98.94460000000001
+HP9_B44__consensus_cluster_109	Fallback	Fungi_sp	Fungi		0.0
+HP9_B44__consensus_cluster_113	A	BLAST_species	Aspergillus	Aspergillus_niger	98.153
+HP9_B44__consensus_cluster_116	C	SINTAX_genus	Aspergillus		1.0
+HP9_B44__consensus_cluster_12	A	BLAST_species	Aspergillus	Aspergillus_niger	97.4734
+HP9_B44__consensus_cluster_149	A	BLAST_species	Aspergillus	Aspergillus_sp	97.4
+HP9_B44__consensus_cluster_15	A	BLAST_species	Aspergillus	Aspergillus_niger	98.2975
+HP9_B44__consensus_cluster_157	A	BLAST_species	Aspergillus	Aspergillus_niger	98.4482
+HP9_B44__consensus_cluster_170	A	BLAST_species	Aspergillus	Aspergillus_sp	97.895
+HP9_B44__consensus_cluster_173	A	BLAST_species	Aspergillus	Aspergillus_niger	98.9254
+HP9_B44__consensus_cluster_178	C	SINTAX_genus	Aspergillus		0.94
+HP9_B44__consensus_cluster_180	A	BLAST_species	Aspergillus	Aspergillus_sp	98.571
+HP9_B44__consensus_cluster_197	A	BLAST_species	Aspergillus	Aspergillus_sp	97.842
+HP9_B44__consensus_cluster_199	A	BLAST_species	Aspergillus	Aspergillus_sp	98.192
+HP9_B44__consensus_cluster_213	A	BLAST_species	Aspergillus	Aspergillus_sp	98.424
+HP9_B44__consensus_cluster_217	A	BLAST_species	Aspergillus	Aspergillus_niger	97.55510000000001
+HP9_B44__consensus_cluster_261	A	BLAST_species	Aspergillus	Aspergillus_niger	97.0256
+HP9_B44__consensus_cluster_266	C	SINTAX_genus	Aspergillus		0.92
+HP9_B44__consensus_cluster_280	A	BLAST_species	Aspergillus	Aspergillus_sp	97.861
+HP9_B44__consensus_cluster_290	A	BLAST_species	Aspergillus	Aspergillus_sp	97.67
+HP9_B44__consensus_cluster_291	C	SINTAX_genus	Aspergillus		0.99
+HP9_B44__consensus_cluster_3	A	BLAST_species	Aspergillus	Aspergillus_niger	97.9332
+HP9_B44__consensus_cluster_34	A	BLAST_species	Aspergillus	Aspergillus_foetidus	97.23859999999999
+HP9_B44__consensus_cluster_356	A	BLAST_species	Aspergillus	Aspergillus_awamori	98.0025
+HP9_B44__consensus_cluster_366	A	BLAST_species	Aspergillus	Aspergillus_niger	97.97
+HP9_B44__consensus_cluster_367	A	BLAST_species	Aspergillus	Aspergillus_niger	97.0068
+HP9_B44__consensus_cluster_38	B	BLAST_genus	Aspergillus		96.975
+HP9_B44__consensus_cluster_394	C	SINTAX_genus	Aspergillus		0.99
+HP9_B44__consensus_cluster_406	A	BLAST_species	Aspergillus	Aspergillus_niger	98.2341
+HP9_B44__consensus_cluster_427	A	BLAST_species	Aspergillus	Aspergillus_sp	98.251
+HP9_B44__consensus_cluster_429	B	BLAST_genus	Aspergillus		98.0386
+HP9_B44__consensus_cluster_436	A	BLAST_species	Aspergillus	Aspergillus_niger	97.34549999999999
+HP9_B44__consensus_cluster_44	A	BLAST_species	Aspergillus	Aspergillus_niger	97.2132
+HP9_B44__consensus_cluster_452	C	SINTAX_genus	Aspergillus		1.0
+HP9_B44__consensus_cluster_476	B	BLAST_genus	Aspergillus		96.6225
+HP9_B44__consensus_cluster_507	A	BLAST_species	Aspergillus	Aspergillus_sp	98.601
+HP9_B44__consensus_cluster_579	A	BLAST_species	Aspergillus	Aspergillus_niger	98.2007
+HP9_B44__consensus_cluster_58	A	BLAST_species	Aspergillus	Aspergillus_niger	97.997
+HP9_B44__consensus_cluster_61	A	BLAST_species	Aspergillus	Aspergillus_sp	97.92
+HP9_B44__consensus_cluster_65	B	BLAST_genus	Aspergillus		95.5992
+HP9_B44__consensus_cluster_70	C	SINTAX_genus	Aspergillus		0.98
+HP9_B44__consensus_cluster_74	A	BLAST_species	Aspergillus	Aspergillus_sp	97.4942
+HP9_B44__consensus_cluster_78	A	BLAST_species	Aspergillus	Aspergillus_sp	98.718
+HP9_B44__consensus_cluster_79	B	BLAST_genus	Aspergillus		95.8118
+HP9_B44__consensus_cluster_80	C	SINTAX_genus	Aspergillus		1.0
+HP9_B44__consensus_cluster_85	A	BLAST_species	Aspergillus	Aspergillus_foetidus	97.6682
+HP9_B44__consensus_cluster_88	A	BLAST_species	Aspergillus	Aspergillus_niger	97.987
+HP9_B44__consensus_cluster_9	C	SINTAX_genus	Aspergillus		0.98
+HP9_B44__consensus_cluster_93	B	BLAST_genus	Aspergillus		98.077
+HPI23_B37__consensus_cluster_10	C	SINTAX_genus	Aspergillus		0.96
+HPI23_B37__consensus_cluster_1113	B	BLAST_genus	Aspergillus		94.352
+HPI23_B37__consensus_cluster_1141	C	SINTAX_genus	Aspergillus		0.98
+HPI23_B37__consensus_cluster_1144	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.6564
+HPI23_B37__consensus_cluster_1157	A	BLAST_species	Aspergillus	Aspergillus_sp	98.98769999999999
+HPI23_B37__consensus_cluster_1175	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.195
+HPI23_B37__consensus_cluster_120	C	SINTAX_genus	Aspergillus		0.98
+HPI23_B37__consensus_cluster_1213	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.246
+HPI23_B37__consensus_cluster_1289	A	BLAST_species	Aspergillus	Aspergillus_sp	98.2531
+HPI23_B37__consensus_cluster_13	C	SINTAX_genus	Aspergillus		0.97
+HPI23_B37__consensus_cluster_1351	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.258
+HPI23_B37__consensus_cluster_1365	B	BLAST_genus	Aspergillus		96.081
+HPI23_B37__consensus_cluster_1394	A	BLAST_species	Aspergillus	Aspergillus_niger	98.44
+HPI23_B37__consensus_cluster_147	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.669
+HPI23_B37__consensus_cluster_1563	A	BLAST_species	Aspergillus	Aspergillus_sp	98.249
+HPI23_B37__consensus_cluster_18	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.289
+HPI23_B37__consensus_cluster_192	A	BLAST_species	Aspergillus	Aspergillus_niger	97.631
+HPI23_B37__consensus_cluster_194	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.73
+HPI23_B37__consensus_cluster_222	C	SINTAX_genus	Aspergillus		0.96
+HPI23_B37__consensus_cluster_225	Fallback	Fungi_sp	Fungi		0.0
+HPI23_B37__consensus_cluster_23	A	BLAST_species	Aspergillus	Aspergillus_sp	97.0137
+HPI23_B37__consensus_cluster_236	B	BLAST_genus	Aspergillus		96.742
+HPI23_B37__consensus_cluster_255	C	SINTAX_genus	Aspergillus		1.0
+HPI23_B37__consensus_cluster_257	A	BLAST_species	Aspergillus	Aspergillus_niger	98.6354
+HPI23_B37__consensus_cluster_270	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.599
+HPI23_B37__consensus_cluster_29	B	BLAST_genus	Aspergillus		96.46549999999999
+HPI23_B37__consensus_cluster_341	A	BLAST_species	Aspergillus	Aspergillus_niger	98.09209999999999
+HPI23_B37__consensus_cluster_361	B	BLAST_genus	Aspergillus		96.037
+HPI23_B37__consensus_cluster_364	A	BLAST_species	Aspergillus	Aspergillus_sp	97.85130000000001
+HPI23_B37__consensus_cluster_367	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.113
+HPI23_B37__consensus_cluster_37	A	BLAST_species	Aspergillus	Aspergillus_sp	97.2621
+HPI23_B37__consensus_cluster_395	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.748
+HPI23_B37__consensus_cluster_405	A	BLAST_species	Aspergillus	Aspergillus_sp	97.921
+HPI23_B37__consensus_cluster_414	A	BLAST_species	Aspergillus	Aspergillus_sp	97.9808
+HPI23_B37__consensus_cluster_420	A	BLAST_species	Aspergillus	Aspergillus_sp	97.1541
+HPI23_B37__consensus_cluster_440	B	BLAST_genus	Aspergillus		94.5273
+HPI23_B37__consensus_cluster_450	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	97.38579999999999
+HPI23_B37__consensus_cluster_457	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	99.273
+HPI23_B37__consensus_cluster_488	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.188
+HPI23_B37__consensus_cluster_545	A	BLAST_species	Aspergillus	Aspergillus_sp	97.65360000000001
+HPI23_B37__consensus_cluster_55	A	BLAST_species	Aspergillus	Aspergillus_niger	97.1769
+HPI23_B37__consensus_cluster_576	A	BLAST_species	Aspergillus	Aspergillus_sp	98.6097
+HPI23_B37__consensus_cluster_586	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.37320000000001
+HPI23_B37__consensus_cluster_6	B	BLAST_genus	Aspergillus		98.8311
+HPI23_B37__consensus_cluster_655	A	BLAST_species	Aspergillus	Aspergillus_sp	97.4995
+HPI23_B37__consensus_cluster_716	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.326
+HPI23_B37__consensus_cluster_908	A	BLAST_species	Aspergillus	Aspergillus_sp	98.224
+HPI23_B37__consensus_cluster_91	A	BLAST_species	Aspergillus	Aspergillus_sp	99.142
+HPI23_B37__consensus_cluster_950	A	BLAST_species	Aspergillus	Aspergillus_niger	98.4848
+HPI23_B37__consensus_cluster_955	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.252
+HPI23_B37__consensus_cluster_968	A	BLAST_species	Aspergillus	Aspergillus_piperis	98.0473
+HPI23_B38__consensus_cluster_0	C	SINTAX_genus	Aspergillus		1.0
+HPI23_B38__consensus_cluster_13	C	SINTAX_genus	Aspergillus		0.99
+HPI23_B38__consensus_cluster_15	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.424
+HPI23_B38__consensus_cluster_16	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.2699
+HPI23_B38__consensus_cluster_17	A	BLAST_species	Aspergillus	Aspergillus_sp	98.6132
+HPI23_B38__consensus_cluster_18	B	BLAST_genus	Aspergillus		98.674
+HPI23_B38__consensus_cluster_2	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.2271
+HPI23_B38__consensus_cluster_20	A	BLAST_species	Aspergillus	Aspergillus_niger	97.9634
+HPI23_B38__consensus_cluster_21	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	97.91569999999999
+HPI23_B38__consensus_cluster_22	C	SINTAX_species	Aspergillus	Aspergillus_piperis	0.92
+HPI23_B38__consensus_cluster_23	B	BLAST_genus	Aspergillus		98.1018
+HPI23_B38__consensus_cluster_24	A	BLAST_species	Aspergillus	Aspergillus_niger	99.12780000000001
+HPI23_B38__consensus_cluster_29	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.606
+HPI23_B38__consensus_cluster_30	A	BLAST_species	Aspergillus	Aspergillus_niger	97.703
+HPI23_B38__consensus_cluster_31	A	BLAST_species	Aspergillus	Aspergillus_niger	97.6636
+HPI23_B38__consensus_cluster_35	A	BLAST_species	Aspergillus	Aspergillus_sp	98.64880000000001
+HPI23_B38__consensus_cluster_37	C	SINTAX_genus	Aspergillus		0.98
+HPI23_B38__consensus_cluster_4	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	99.263
+HPI23_B38__consensus_cluster_42	B	BLAST_genus	Aspergillus		94.04150000000001
+HPI23_B38__consensus_cluster_44	C	SINTAX_genus	Aspergillus		1.0
+HPI23_B38__consensus_cluster_47	A	BLAST_species	Aspergillus	Aspergillus_sp	98.6091
+HPI23_B38__consensus_cluster_48	C	SINTAX_species	Aspergillus	Aspergillus_piperis	0.91
+HPI23_B38__consensus_cluster_52	C	SINTAX_genus	Aspergillus		0.99
+HPI23_B38__consensus_cluster_53	A	BLAST_species	Aspergillus	Aspergillus_niger	97.996
+HPI23_B38__consensus_cluster_57	A	BLAST_species	Aspergillus	Aspergillus_sp	98.7637
+HPI23_B38__consensus_cluster_61	A	BLAST_species	Aspergillus	Aspergillus_niger	97.3668
+HPI23_B38__consensus_cluster_68	C	SINTAX_species	Aspergillus	Aspergillus_piperis	0.97
+HPI23_B38__consensus_cluster_71	B	BLAST_genus	Aspergillus		98.73429999999999
+HPI23_B38__consensus_cluster_72	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.429
+HPI23_B38__consensus_cluster_9	A	BLAST_species	Aspergillus	Aspergillus_sp	98.50739999999999
+HPI23_B38__consensus_cluster_95	C	SINTAX_species	Aspergillus	Aspergillus_piperis	0.9
+HPI23_B40__consensus_cluster_103	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	97.5308
+HPI23_B40__consensus_cluster_110	C	SINTAX_genus	Aspergillus		1.0
+HPI23_B40__consensus_cluster_138	A	BLAST_species	Aspergillus	Aspergillus_sp	98.741
+HPI23_B40__consensus_cluster_16	B	BLAST_genus	Aspergillus		99.12679999999999
+HPI23_B40__consensus_cluster_17	C	SINTAX_genus	Aspergillus		0.96
+HPI23_B40__consensus_cluster_19	A	BLAST_species	Aspergillus	Aspergillus_sp	98.31154545454547
+HPI23_B40__consensus_cluster_192	A	BLAST_species	Aspergillus	Aspergillus_sp	97.8107
+HPI23_B40__consensus_cluster_2	C	SINTAX_genus	Aspergillus		0.92
+HPI23_B40__consensus_cluster_244	B	BLAST_genus	Aspergillus		98.21039999999999
+HPI23_B40__consensus_cluster_25	A	BLAST_species	Aspergillus	Aspergillus_sp	98.3955
+HPI23_B40__consensus_cluster_26	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.921
+HPI23_B40__consensus_cluster_3	B	BLAST_genus	Aspergillus		98.6615
+HPI23_B40__consensus_cluster_34	B	BLAST_genus	Aspergillus		98.429
+HPI23_B40__consensus_cluster_4	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	98.778
+HPI23_B40__consensus_cluster_43	B	BLAST_genus	Aspergillus		97.4726
+HPI23_B40__consensus_cluster_45	C	SINTAX_genus	Aspergillus		0.98
+HPI23_B40__consensus_cluster_47	Fallback	Fungi_sp	Fungi		0.0
+HPI23_B40__consensus_cluster_53	A	BLAST_species	Aspergillus	Aspergillus_niger	97.8793
+HPI23_B40__consensus_cluster_73	C	SINTAX_genus	Aspergillus		0.98
+HPI23_B40__consensus_cluster_76	A	BLAST_species	Aspergillus	Aspergillus_tubingensis	99.647
+HPI23_B40__consensus_cluster_81	A	BLAST_species	Aspergillus	Aspergillus_sp	97.0854
+HPI23_B40__consensus_cluster_84	B	BLAST_genus	Aspergillus		98.78880000000001
+HPI23_B40__consensus_cluster_87	A	BLAST_species	Aspergillus	Aspergillus_sp	97.183
+HPI23_B40__consensus_cluster_91	B	BLAST_genus	Aspergillus		97.8323
+HPI25_B25__consensus_cluster_1012	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	99.0921
+HPI25_B25__consensus_cluster_1042	B	BLAST_genus	Rhizopus		96.3038
+HPI25_B25__consensus_cluster_1053	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HPI25_B25__consensus_cluster_106	B	BLAST_genus	Rhizopus		95.1479
+HPI25_B25__consensus_cluster_11	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B25__consensus_cluster_112	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3191
+HPI25_B25__consensus_cluster_1123	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HPI25_B25__consensus_cluster_1132	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HPI25_B25__consensus_cluster_114	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B25__consensus_cluster_1168	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6853
+HPI25_B25__consensus_cluster_120	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HPI25_B25__consensus_cluster_123	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B25__consensus_cluster_126	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B25__consensus_cluster_140	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93
+HPI25_B25__consensus_cluster_15	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2869
+HPI25_B25__consensus_cluster_16	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.39840000000001
+HPI25_B25__consensus_cluster_170	B	BLAST_genus	Rhizopus		95.6155
+HPI25_B25__consensus_cluster_176	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B25__consensus_cluster_177	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HPI25_B25__consensus_cluster_197	B	BLAST_genus	Rhizopus		94.6542
+HPI25_B25__consensus_cluster_2	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.3416
+HPI25_B25__consensus_cluster_293	B	BLAST_genus	Rhizopus		97.00681818181819
+HPI25_B25__consensus_cluster_32	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B25__consensus_cluster_339	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.48870000000001
+HPI25_B25__consensus_cluster_391	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HPI25_B25__consensus_cluster_396	B	BLAST_genus	Rhizopus		96.8831
+HPI25_B25__consensus_cluster_4	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.587
+HPI25_B25__consensus_cluster_413	B	BLAST_genus	Rhizopus		96.15549999999999
+HPI25_B25__consensus_cluster_429	B	BLAST_genus	Rhizopus		97.8326
+HPI25_B25__consensus_cluster_430	B	BLAST_genus	Rhizopus		96.44030000000001
+HPI25_B25__consensus_cluster_447	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6307
+HPI25_B25__consensus_cluster_452	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HPI25_B25__consensus_cluster_454	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2889
+HPI25_B25__consensus_cluster_461	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HPI25_B25__consensus_cluster_47	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.868
+HPI25_B25__consensus_cluster_479	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.92
+HPI25_B25__consensus_cluster_486	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.93
+HPI25_B25__consensus_cluster_508	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HPI25_B25__consensus_cluster_522	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.79839999999999
+HPI25_B25__consensus_cluster_534	B	BLAST_genus	Rhizopus		96.481
+HPI25_B25__consensus_cluster_555	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B25__consensus_cluster_58	B	BLAST_genus	Rhizopus		96.256
+HPI25_B25__consensus_cluster_598	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.0791
+HPI25_B25__consensus_cluster_601	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.958
+HPI25_B25__consensus_cluster_608	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1777
+HPI25_B25__consensus_cluster_616	B	BLAST_genus	Rhizopus		96.3553
+HPI25_B25__consensus_cluster_631	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1197
+HPI25_B25__consensus_cluster_649	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.6532
+HPI25_B25__consensus_cluster_71	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.9
+HPI25_B25__consensus_cluster_725	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1046
+HPI25_B25__consensus_cluster_737	B	BLAST_genus	Rhizopus		96.4902
+HPI25_B25__consensus_cluster_748	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.5462
+HPI25_B25__consensus_cluster_807	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HPI25_B25__consensus_cluster_822	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B25__consensus_cluster_824	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2878
+HPI25_B25__consensus_cluster_827	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4965
+HPI25_B25__consensus_cluster_867	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B25__consensus_cluster_88	B	BLAST_genus	Rhizopus		96.8638
+HPI25_B25__consensus_cluster_93	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	1.0
+HPI25_B25__consensus_cluster_98	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.12039999999999
+HPI25_B26__consensus_cluster_10	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B26__consensus_cluster_1029	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B26__consensus_cluster_1033	C	SINTAX_genus	Rhizopus		0.9
+HPI25_B26__consensus_cluster_1097	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4955
+HPI25_B26__consensus_cluster_1099	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7492
+HPI25_B26__consensus_cluster_1149	B	BLAST_genus	Rhizopus		97.396
+HPI25_B26__consensus_cluster_1174	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B26__consensus_cluster_119	B	BLAST_genus	Rhizopus		96.9598
+HPI25_B26__consensus_cluster_1269	C	SINTAX_genus	Rhizopus		0.91
+HPI25_B26__consensus_cluster_1285	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.682
+HPI25_B26__consensus_cluster_1287	B	BLAST_genus	Rhizopus		96.37870000000001
+HPI25_B26__consensus_cluster_1332	B	BLAST_genus	Rhizopus		96.0371
+HPI25_B26__consensus_cluster_1414	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B26__consensus_cluster_1437	B	BLAST_genus	Rhizopus		96.53529999999999
+HPI25_B26__consensus_cluster_1480	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.2739
+HPI25_B26__consensus_cluster_157	B	BLAST_genus	Rhizopus		96.7942
+HPI25_B26__consensus_cluster_158	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.91
+HPI25_B26__consensus_cluster_1581	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B26__consensus_cluster_160	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.0176
+HPI25_B26__consensus_cluster_165	B	BLAST_genus	Rhizopus		95.0951
+HPI25_B26__consensus_cluster_1675	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.1438
+HPI25_B26__consensus_cluster_1867	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	98.0026
+HPI25_B26__consensus_cluster_196	B	BLAST_genus	Rhizopus		96.74170000000001
+HPI25_B26__consensus_cluster_20	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B26__consensus_cluster_2097	B	BLAST_genus	Rhizopus		96.46560000000001
+HPI25_B26__consensus_cluster_2109	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7862
+HPI25_B26__consensus_cluster_227	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B26__consensus_cluster_228	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B26__consensus_cluster_2330	B	BLAST_genus	Rhizopus		96.5273
+HPI25_B26__consensus_cluster_238	B	BLAST_genus	Rhizopus		95.7197
+HPI25_B26__consensus_cluster_26	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.96
+HPI25_B26__consensus_cluster_2829	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.98
+HPI25_B26__consensus_cluster_33	Fallback	Fungi_sp	Fungi		0.0
+HPI25_B26__consensus_cluster_335	B	BLAST_genus	Rhizopus		96.9016
+HPI25_B26__consensus_cluster_365	B	BLAST_genus	Rhizopus		96.99640000000001
+HPI25_B26__consensus_cluster_368	B	BLAST_genus	Rhizopus		96.91890000000001
+HPI25_B26__consensus_cluster_423	B	BLAST_genus	Rhizopus		95.6822
+HPI25_B26__consensus_cluster_451	B	BLAST_genus	Rhizopus		96.42339999999999
+HPI25_B26__consensus_cluster_578	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B26__consensus_cluster_614	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B26__consensus_cluster_698	B	BLAST_genus	Rhizopus		96.7474
+HPI25_B26__consensus_cluster_75	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.7477
+HPI25_B26__consensus_cluster_819	B	BLAST_genus	Rhizopus		96.3035
+HPI25_B26__consensus_cluster_876	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.3754
+HPI25_B26__consensus_cluster_891	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.94
+HPI25_B26__consensus_cluster_899	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.99
+HPI25_B26__consensus_cluster_93	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.8108
+HPI25_B26__consensus_cluster_950	C	SINTAX_species	Rhizopus	Rhizopus_stolonifer	0.95
+HPI25_B26__consensus_cluster_971	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.4587
+HPI25_B26__consensus_cluster_984	A	BLAST_species	Rhizopus	Rhizopus_stolonifer	97.2573
+HPI25_B26__consensus_cluster_994	Fallback	Fungi_sp	Fungi		0.0
+HPIN1_B49__consensus_cluster_12	A	BLAST_species	Cladosporium	Cladosporium_sp	99.2758
+HPIN1_B49__consensus_cluster_123	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.6561
+HPIN1_B49__consensus_cluster_128	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.57
+HPIN1_B49__consensus_cluster_17	B	BLAST_genus	Cladosporium		97.70328571428571
+HPIN1_B49__consensus_cluster_182	C	SINTAX_genus	Cladosporium		0.94
+HPIN1_B49__consensus_cluster_25	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.4
+HPIN1_B49__consensus_cluster_3	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.2702
+HPIN1_B49__consensus_cluster_32	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.203
+HPIN1_B49__consensus_cluster_324	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.795
+HPIN1_B49__consensus_cluster_337	B	BLAST_genus	Cladosporium		99.602
+HPIN1_B49__consensus_cluster_4	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.16427272727273
+HPIN1_B49__consensus_cluster_41	Fallback	Fungi_sp	Fungi		0.0
+HPIN1_B49__consensus_cluster_52	A	BLAST_species	Fungi_gen_Incertae_sedis	Fungi_sp	99.44000000000001
+HPIN1_B49__consensus_cluster_54	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.78
+HPIN1_B49__consensus_cluster_6	C	SINTAX_genus	Cladosporium		0.96
+HPIN1_B49__consensus_cluster_8	A	BLAST_species	Cladosporium	Cladosporium_herbarum	97.7554
+HPIN1_B50__consensus_cluster_34	Fallback	Fungi_sp	Fungi		0.0
+HPIN1_B51__consensus_cluster_13	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.62
+HPIN1_B51__consensus_cluster_16	A	BLAST_species	Cladosporium	Cladosporium_sp	99.244
+HPIN1_B51__consensus_cluster_17	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.605
+HPIN1_B51__consensus_cluster_19	B	BLAST_genus	Cladosporium		99.4789
+HPIN1_B51__consensus_cluster_28	C	SINTAX_genus	Cladosporium		0.95
+HPIN1_B51__consensus_cluster_31	A	BLAST_species	Cladosporium	Cladosporium_sp	99.4411
+HPIN1_B51__consensus_cluster_57	A	BLAST_species	Dothideomycetes_gen_Incertae_sedis	Dothideomycetes_sp	99.0312
+HPIN1_B51__consensus_cluster_9	B	BLAST_genus	Cladosporium		97.90372727272728
+HPIN1_B52__consensus_cluster_102	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.55019999999999
+HPIN1_B52__consensus_cluster_104	A	BLAST_species	Cladosporium	Cladosporium_sp	99.805
+HPIN1_B52__consensus_cluster_11	B	BLAST_genus	Cladosporium		95.5292
+HPIN1_B52__consensus_cluster_12	Fallback	Fungi_sp	Fungi		0.0
+HPIN1_B52__consensus_cluster_128	A	BLAST_species	Cladosporium	Cladosporium_herbarum	99.2794
+HPIN1_B52__consensus_cluster_142	A	BLAST_species	Cladosporium	Cladosporium_tenuissimum	99.2963
+HPIN1_B52__consensus_cluster_170	A	BLAST_species	Cladosporium	Cladosporium_pseudocladosporioides	99.802
+HPIN1_B52__consensus_cluster_23	A	BLAST_species	Cladosporium	Cladosporium_sp	99.44120000000001
+HPIN1_B52__consensus_cluster_24	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.443
+HPIN1_B52__consensus_cluster_3	A	BLAST_species	Cladosporium	Cladosporium_subuliforme	97.91900000000001
+HPIN1_B52__consensus_cluster_34	Fallback	Fungi_sp	Fungi		0.0
+HPIN1_B52__consensus_cluster_47	A	BLAST_species	Cladosporium	Cladosporium_cladosporioides	99.4772
+HPIN1_B52__consensus_cluster_6	A	BLAST_species	Cladosporium	Cladosporium_sp	98.8631
+HPIN1_B52__consensus_cluster_77	Fallback	Fungi_sp	Fungi		0.0
+HPIN1_B52__consensus_cluster_94	A	BLAST_species	Cladosporium	Cladosporium_sp	99.431
